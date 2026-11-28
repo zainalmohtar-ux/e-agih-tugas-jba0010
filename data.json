@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-28T09:48:59.774Z",
+  "updatedAt": "2026-11-28T09:49:33.658Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -901,7 +901,7 @@
       "id": "T076",
       "name": "Penyelaras Smart Centre Sekolah",
       "category": "Pentadbiran",
-      "weight": 3,
+      "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G006",
       "status": "Disahkan"
