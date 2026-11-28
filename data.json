@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-28T09:49:33.658Z",
+  "updatedAt": "2026-11-28T09:56:19.552Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -399,7 +399,7 @@
       "category": "Peperiksaan dan Pentaksiran",
       "weight": 6,
       "qualification": "SEMUA",
-      "teacherId": "G017",
+      "teacherId": "G014",
       "status": "Disahkan"
     },
     {
