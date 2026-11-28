@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-28T09:41:12.551Z",
+  "updatedAt": "2026-11-28T09:42:34.582Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -615,7 +615,7 @@
       "category": "Kokurikulum",
       "weight": 5,
       "qualification": "SEMUA",
-      "teacherId": "G001",
+      "teacherId": "G008",
       "status": "Disahkan"
     },
     {
