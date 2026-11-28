@@ -156,14 +156,14 @@
                             <span>Surat Perlantikan Tugas</span>
                         </button>
 
-                        <button onclick="openSheetSyncModal()" id="btnSheetSyncStatus" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-500 text-white border border-teal-400/40 transition shadow-sm">
-                            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
-                            <span id="sheetSyncBtnText">Google Sheets: Aktif</span>
+                        <button onclick="openBackupModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-500 text-white border border-teal-400/40 transition shadow-sm">
+                            <i data-lucide="github" class="w-3.5 h-3.5"></i>
+                            <span id="githubSyncBtnLabel">GitHub Sync &amp; Sandaran</span>
                         </button>
 
                         <span id="activeStorageIndicator" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] font-medium bg-white/10 text-blue-100 border border-white/10">
                             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                            Simpanan Aktif: 19 Guru &bull; 76 Tugasan
+                            Simpanan Auto: 19 Guru &bull; 76 Tugasan
                         </span>
                     </div>
                 </div>
@@ -208,7 +208,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs">
             <div class="flex items-center gap-2">
                 <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span><strong class="text-emerald-300">Mod Pentadbir Aktif:</strong> Anda boleh mengubah agihan guru, pemberatan mata (1–10), had beban, dan mengesahkan tugasan secara pukal.</span>
+                <span><strong class="text-emerald-300">Mod Pentadbir Aktif:</strong> Semua perubahan disimpan secara automatik di dalam sistem HTML ini.</span>
             </div>
             <div class="flex flex-wrap items-center gap-2">
                 <button onclick="bulkConfirmAllTasks()" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold rounded-lg transition">
@@ -227,706 +227,461 @@
     </div>
 
     <!-- ===================================================================== -->
-    <!-- KANDUNGAN UTAMA APLIKASI -->
+    <!-- MODAL 6: PENGURUSAN GITHUB AUTO-SYNC & SANDARAN DATA -->
     <!-- ===================================================================== -->
-    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
-
-        <!-- ================================================================= -->
-        <!-- TAB 1: PAPAN PEMUKA EKSEKUTIF -->
-        <!-- ================================================================= -->
-        <section id="section-dashboard" class="space-y-5">
-            
-            <!-- 1. 4 Kad KPI Korporat (Ultra-Nipis & Berwarna) -->
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5">
-                <!-- KPI 1: Jumlah Guru Aktif -->
-                <div class="bg-gradient-to-br from-blue-50 via-white to-blue-50/70 rounded-xl border border-blue-200/80 border-l-4 border-l-blue-600 px-3.5 py-2 shadow-2xs hover:shadow-sm transition flex items-center justify-between gap-2">
-                    <div class="min-w-0">
-                        <p class="text-[10px] font-bold text-blue-700/80 uppercase tracking-wider truncate">Jumlah Guru Aktif</p>
-                        <div class="flex items-baseline gap-2 mt-0.5">
-                            <h3 id="statTotalTeachers" class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight tabular-nums leading-none">19</h3>
-                            <span class="text-[10px] font-medium text-blue-700 truncate">SK Seri Chantek</span>
-                        </div>
-                    </div>
-                    <div class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                        <i data-lucide="users" class="w-3.5 h-3.5"></i>
-                    </div>
-                </div>
-
-                <!-- KPI 2: Jumlah Tugasan & Status Agihan -->
-                <div class="bg-gradient-to-br from-indigo-50 via-white to-indigo-50/70 rounded-xl border border-indigo-200/80 border-l-4 border-l-indigo-600 px-3.5 py-2 shadow-2xs hover:shadow-sm transition flex items-center justify-between gap-2">
-                    <div class="min-w-0">
-                        <p class="text-[10px] font-bold text-indigo-700/80 uppercase tracking-wider truncate">Tugasan &amp; Agihan</p>
-                        <div class="flex items-baseline gap-2 mt-0.5">
-                            <h3 id="statTotalAssigned" class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight tabular-nums leading-none">76 / 76</h3>
-                            <span id="statTotalPointsAll" class="text-[10px] font-semibold text-indigo-700 truncate">455 mata</span>
-                        </div>
-                    </div>
-                    <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                        <i data-lucide="clipboard-check" class="w-3.5 h-3.5"></i>
-                    </div>
-                </div>
-
-                <!-- KPI 3: Purata Mata Beban Guru -->
-                <div class="bg-gradient-to-br from-emerald-50 via-white to-emerald-50/70 rounded-xl border border-emerald-200/80 border-l-4 border-l-emerald-600 px-3.5 py-2 shadow-2xs hover:shadow-sm transition flex items-center justify-between gap-2">
-                    <div class="min-w-0">
-                        <p class="text-[10px] font-bold text-emerald-700/80 uppercase tracking-wider truncate">Purata Mata Beban</p>
-                        <div class="flex items-baseline gap-2 mt-0.5">
-                            <h3 id="statAvgWeight" class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight tabular-nums leading-none">0.0</h3>
-                            <span id="statIdealRangeText" class="text-[10px] font-semibold text-emerald-700 truncate">Ideal: 20 - 30m</span>
-                        </div>
-                    </div>
-                    <div class="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                        <i data-lucide="scale" class="w-3.5 h-3.5"></i>
-                    </div>
-                </div>
-
-                <!-- KPI 4: Indeks Keseimbangan Sekolah -->
-                <div class="bg-gradient-to-br from-amber-50 via-white to-amber-50/70 rounded-xl border border-amber-200/80 border-l-4 border-l-amber-500 px-3.5 py-2 shadow-2xs hover:shadow-sm transition flex items-center justify-between gap-2">
-                    <div class="min-w-0">
-                        <p class="text-[10px] font-bold text-amber-700/80 uppercase tracking-wider truncate">Indeks Keseimbangan</p>
-                        <div class="flex items-baseline gap-2 mt-0.5">
-                            <h3 id="statBalanceIndex" class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight tabular-nums leading-none">0%</h3>
-                            <span id="statBalanceDesc" class="text-[10px] font-semibold text-amber-700 truncate">0/19 guru ideal</span>
-                        </div>
-                    </div>
-                    <div class="w-8 h-8 rounded-lg bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-2xs">
-                        <i data-lucide="activity" class="w-3.5 h-3.5"></i>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 2. Panel Analisis Pintar & Cadangan Tindakan Pentadbir -->
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="px-5 py-3.5 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-2">
-                    <div class="flex items-center gap-2">
-                        <i data-lucide="sparkles" class="w-4 h-4 text-amber-400"></i>
-                        <h2 class="text-xs sm:text-sm font-bold tracking-wide uppercase">Analisis Pintar & Cadangan Penyeimbangan Beban</h2>
-                    </div>
-                    <span class="text-[11px] text-slate-300">Pengesanan automatik berdasarkan had beban individu guru</span>
-                </div>
-                <div id="smartAdvisoryContent" class="p-5 grid grid-cols-1 lg:grid-cols-2 gap-4">
-                    <!-- Dijana secara dinamik oleh JS -->
-                </div>
-            </div>
-
-            <!-- 3. Graf Bar Mendatar Bertindan (Lebar Penuh / Full-Width) -->
-            <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col">
-                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-5 pb-4 border-b border-slate-100">
+    <div id="backupModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+        <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-xl border border-slate-100 overflow-hidden">
+            <div class="px-6 py-4 bg-[#122d5c] text-white flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="github" class="w-5 h-5 text-amber-400"></i>
                     <div>
-                        <h2 class="text-base sm:text-lg font-bold text-slate-900">Taburan Beban Tugasan Mengikut Guru (Keseluruhan Sekolah)</h2>
-                        <p class="text-xs text-slate-500 mt-0.5">Pecahan mata pemberatan mengikut bidang utama berbanding zon sasaran ideal (<span id="chartIdealLabel" class="font-semibold text-slate-700">20 - 30</span> mata). Klik pada mana-mana bar untuk melihat perincian tugas guru.</p>
-                    </div>
-                    <div class="flex flex-wrap items-center gap-3 text-xs bg-slate-50 px-3.5 py-2 rounded-xl border border-slate-200">
-                        <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-3 h-3 rounded-sm bg-purple-600"></span>Pentadbiran</span>
-                        <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-3 h-3 rounded-sm bg-blue-600"></span>Kurikulum</span>
-                        <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-3 h-3 rounded-sm bg-teal-500"></span>HEM</span>
-                        <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-3 h-3 rounded-sm bg-orange-500"></span>Kokurikulum</span>
-                        <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-3 h-3 rounded-sm bg-indigo-500"></span>Peng. Kelas</span>
-                        <span class="flex items-center gap-1.5 font-medium text-slate-700"><span class="w-3 h-3 rounded-sm bg-slate-500"></span>Bidang Lain</span>
+                        <h3 class="text-base font-bold">Auto-Simpan ke GitHub (data.json)</h3>
+                        <p class="text-[11px] text-blue-200">Simpanan berpusat terus dalam repositori GitHub anda</p>
                     </div>
                 </div>
-                <div class="relative w-full h-[560px]">
+                <button onclick="closeModal('backupModal')" class="text-blue-200 hover:text-white p-1 rounded-lg">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="p-6 space-y-4 text-xs overflow-y-auto">
+                <div class="p-3.5 rounded-xl bg-slate-900 text-slate-100 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="font-bold text-amber-300 flex items-center gap-1.5">
+                            <i data-lucide="cloud-upload" class="w-4 h-4"></i>
+                            Konfigurasi Repositori GitHub
+                        </span>
+                        <span id="ghStatusPill" class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-700 text-slate-300">Mod Tempatan</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                        <div>
+                            <label class="block text-[11px] text-slate-400 mb-1">Pemilik (Username)</label>
+                            <input type="text" id="ghOwnerInput" value="zainalmohtar-ux" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-white font-mono text-xs">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-slate-400 mb-1">Nama Repositori</label>
+                            <input type="text" id="ghRepoInput" value="e-agih-tugas-jba0010" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-white font-mono text-xs">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] text-slate-400 mb-1">Nama Fail Data</label>
+                            <input type="text" id="ghPathInput" value="data.json" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-white font-mono text-xs">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-[11px] text-slate-400 mb-1">GitHub Personal Access Token (PAT - skop Contents: Read &amp; Write)</label>
+                        <input type="password" id="ghTokenInput" placeholder="github_pat_... atau ghp_..." class="w-full px-3 py-2 rounded-lg bg-slate-800 border border-slate-700 text-white font-mono text-xs">
+                        <p class="text-[10px] text-slate-400 mt-1">
+                            Token disimpan hanya pada pelayar Pentadbir ini. Guru lain yang membuka pautan GitHub Pages akan membaca fail <code class="text-amber-300">data.json</code> secara automatik tanpa perlukan token.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2 pt-1">
+                        <button onclick="saveGithubConfigAndPush()" class="inline-flex items-center gap-1.5 px-3.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-lg transition">
+                            <i data-lucide="save" class="w-3.5 h-3.5"></i>
+                            Simpan Token &amp; Hantar ke GitHub
+                        </button>
+                        <button onclick="pullFromGithub(true)" class="inline-flex items-center gap-1.5 px-3 py-2 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition">
+                            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+                            Tarik Data Terkini
+                        </button>
+                        <button onclick="clearGithubToken()" class="inline-flex items-center gap-1 px-2.5 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg transition">
+                            Putuskan Token
+                        </button>
+                    </div>
+                </div>
+
+                <div class="border-t border-slate-200 pt-3 flex flex-wrap items-center gap-2">
+                    <button onclick="exportBackupJson()" class="inline-flex items-center gap-1.5 px-3.5 py-2 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl transition shadow-sm">
+                        <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                        Muat Turun Sandaran (.JSON)
+                    </button>
+                    <label class="inline-flex items-center gap-1.5 px-3.5 py-2 bg-slate-800 hover:bg-slate-700 text-white font-bold rounded-xl transition shadow-sm cursor-pointer">
+                        <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+                        <span>Pulihkan (.JSON)</span>
+                        <input type="file" accept=".json" onchange="importBackupJson(event)" class="hidden">
+                    </label>
+                    <button onclick="confirmResetDefaultData()" class="inline-flex items-center gap-1.5 px-3 py-2 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 font-bold rounded-xl transition">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                        Set Semula Asal
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- KANDUNGAN UTAMA (5 TAB) & MODAL TERAS -->
+    <!-- ===================================================================== -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+        <!-- TAB 1: PAPAN PEMUKA -->
+        <section id="section-dashboard" class="space-y-6">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs">
+                    <div class="text-xs font-semibold text-slate-500">Jumlah Guru Aktif</div>
+                    <div id="statTotalTeachers" class="text-2xl font-extrabold text-slate-900 mt-1">19</div>
+                    <div class="text-[11px] text-slate-400 mt-0.5">SK Seri Chantek (JBA0010)</div>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs">
+                    <div class="text-xs font-semibold text-slate-500">Agihan Tugasan</div>
+                    <div id="statTotalAssigned" class="text-2xl font-extrabold text-brand-700 mt-1">76 / 76</div>
+                    <div id="statTotalPointsAll" class="text-[11px] font-semibold text-slate-500 mt-0.5">0 mata</div>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs">
+                    <div class="text-xs font-semibold text-slate-500">Purata Pemberatan</div>
+                    <div id="statAvgWeight" class="text-2xl font-extrabold text-slate-900 mt-1">0.0</div>
+                    <div id="statIdealRangeText" class="text-[11px] font-semibold text-emerald-600 mt-0.5">Ideal: 20 - 30m</div>
+                </div>
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs">
+                    <div class="text-xs font-semibold text-slate-500">Indeks Keseimbangan</div>
+                    <div id="statBalanceIndex" class="text-2xl font-extrabold text-emerald-600 mt-1">0%</div>
+                    <div id="statBalanceDesc" class="text-[11px] text-slate-500 mt-0.5">0/19 guru ideal</div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs space-y-3">
+                <div class="flex items-center justify-between">
+                    <h2 class="text-sm font-extrabold text-slate-900 flex items-center gap-2">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-amber-500"></i>
+                        Analisis Pintar &amp; Cadangan Penyeimbangan
+                    </h2>
+                    <span class="text-[11px] font-semibold text-slate-500">Zon Ideal: <strong id="chartIdealLabel">20 - 30</strong> mata</span>
+                </div>
+                <div id="smartAdvisoryContent" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h2 class="text-sm font-extrabold text-slate-900">Taburan Pemberatan Beban Tugas Guru</h2>
+                        <p class="text-xs text-slate-500">Klik mana-mana bar guru untuk melihat perincian tugasan individu</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3 text-[11px] font-semibold text-slate-600">
+                        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-[#9333ea]"></span>Pentadbiran</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-[#2563eb]"></span>Kurikulum</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-[#14b8a6]"></span>HEM</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-[#f97316]"></span>Kokurikulum</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-[#6366f1]"></span>Kelas</span>
+                        <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-[#64748b]"></span>Lain</span>
+                    </div>
+                </div>
+                <div class="h-[460px] w-full">
                     <canvas id="workloadChart"></canvas>
                 </div>
             </div>
 
-            <!-- 4. Jadual Ringkasan Prestasi & Kapasiti Guru -->
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="p-5 border-b border-slate-200 space-y-4">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                        <div>
-                            <h2 class="text-base font-bold text-slate-900">Jadual Ringkasan Prestasi & Kapasiti Guru</h2>
-                            <p class="text-xs text-slate-500">Klik pada mana-mana baris guru untuk melihat senarai penuh tugasan atau mencetak surat perlantikan rasmi.</p>
-                        </div>
-                        <div class="flex items-center gap-2 no-print">
-                            <label for="sortDashboardSelect" class="text-xs font-medium text-slate-500">Susun:</label>
-                            <select id="sortDashboardSelect" onchange="renderDashboard()" class="px-3 py-1.5 border border-slate-300 rounded-xl text-xs font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
-                                <option value="weight-desc">Mata Tertinggi &rarr; Terendah</option>
-                                <option value="weight-asc">Mata Terendah &rarr; Tertinggi</option>
-                                <option value="id-asc">ID Guru (G001 &ndash; G019)</option>
-                                <option value="name-asc">Nama Guru (A &ndash; Z)</option>
-                            </select>
-                        </div>
+            <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs space-y-4">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button id="filter-all" onclick="setFilterStatus('all')" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 text-white">Semua (<span id="count-all">19</span>)</button>
+                        <button id="filter-under" onclick="setFilterStatus('under')" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200">Kurang Beban (<span id="count-under">0</span>)</button>
+                        <button id="filter-ideal" onclick="setFilterStatus('ideal')" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">Seimbang (<span id="count-ideal">0</span>)</button>
+                        <button id="filter-over" onclick="setFilterStatus('over')" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">Terlebih Beban (<span id="count-over">0</span>)</button>
                     </div>
-
-                    <!-- Bar Carian & Penapis Status -->
-                    <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 no-print">
-                        <div class="relative flex-1 max-w-md">
-                            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-2.5"></i>
-                            <input type="text" id="searchDashboardInput" oninput="renderDashboard()" placeholder="Cari ID, nama guru, jawatan atau opsyen..." class="w-full pl-9 pr-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
-                        </div>
-
-                        <div class="flex flex-wrap items-center gap-1.5">
-                            <button onclick="setFilterStatus('all')" id="filter-all" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 text-white transition">
-                                Semua (<span id="count-all">19</span>)
-                            </button>
-                            <button onclick="setFilterStatus('under')" id="filter-under" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100 transition">
-                                Kurang Beban (<span id="count-under">0</span>)
-                            </button>
-                            <button onclick="setFilterStatus('ideal')" id="filter-ideal" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">
-                                Seimbang (<span id="count-ideal">0</span>)
-                            </button>
-                            <button onclick="setFilterStatus('over')" id="filter-over" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100 transition">
-                                Terlebih Beban (<span id="count-over">0</span>)
-                            </button>
-                        </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <input type="text" id="searchDashboardInput" oninput="renderDashboard()" placeholder="Cari nama / ID / opsyen guru..." class="px-3 py-1.5 border border-slate-300 rounded-xl text-xs w-56 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <select id="sortDashboardSelect" onchange="renderDashboard()" class="px-3 py-1.5 border border-slate-300 rounded-xl text-xs font-semibold bg-white">
+                            <option value="weight-desc">Beban Tertinggi</option>
+                            <option value="weight-asc">Beban Terendah</option>
+                            <option value="name-asc">Nama (A - Z)</option>
+                            <option value="id-asc">ID Guru</option>
+                        </select>
                     </div>
                 </div>
-
                 <div class="overflow-x-auto">
-                    <table class="min-w-full divide-y divide-slate-200">
-                        <thead class="bg-slate-50">
+                    <table class="min-w-full divide-y divide-slate-200 text-left">
+                        <thead class="bg-slate-50 text-[11px] font-bold text-slate-600 uppercase">
                             <tr>
-                                <th class="px-4 py-3 text-left text-[11px] font-bold text-slate-600 uppercase tracking-wider w-20">ID</th>
-                                <th class="px-4 py-3 text-left text-[11px] font-bold text-slate-600 uppercase tracking-wider">Nama Guru & Opsyen</th>
-                                <th class="px-4 py-3 text-center text-[11px] font-bold text-slate-600 uppercase tracking-wider">Bil. Tugas</th>
-                                <th class="px-4 py-3 text-left text-[11px] font-bold text-slate-600 uppercase tracking-wider min-w-[200px]">Tahap Beban & Kapasiti</th>
-                                <th class="px-4 py-3 text-center text-[11px] font-bold text-slate-600 uppercase tracking-wider">Baki</th>
-                                <th class="px-4 py-3 text-center text-[11px] font-bold text-slate-600 uppercase tracking-wider">Status</th>
-                                <th class="px-4 py-3 text-right text-[11px] font-bold text-slate-600 uppercase tracking-wider no-print">Tindakan</th>
+                                <th class="px-4 py-3">ID</th>
+                                <th class="px-4 py-3">Nama Guru &amp; Jawatan</th>
+                                <th class="px-4 py-3 text-center">Bil. Tugas</th>
+                                <th class="px-4 py-3 w-48">Pemberatan Beban</th>
+                                <th class="px-4 py-3 text-center">Baki</th>
+                                <th class="px-4 py-3 text-center">Status</th>
+                                <th class="px-4 py-3 text-right no-print">Tindakan</th>
                             </tr>
                         </thead>
-                        <tbody id="dashboardSummaryTableBody" class="bg-white divide-y divide-slate-200">
-                            <!-- Dijana oleh JS -->
-                        </tbody>
+                        <tbody id="dashboardSummaryTableBody" class="divide-y divide-slate-100"></tbody>
                     </table>
                 </div>
             </div>
-
         </section>
 
-        <!-- ================================================================= -->
-        <!-- TAB 2: SENARAI TUGASAN & PEMBERATAN (76 TUGASAN) -->
-        <!-- ================================================================= -->
-        <section id="section-tasks" class="hidden space-y-5">
-            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-4">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <!-- TAB 2: SENARAI TUGASAN -->
+        <section id="section-tasks" class="hidden space-y-4">
+            <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                        <h2 class="text-lg font-bold text-slate-900">Senarai Tugasan & Pemberatan (T001 &ndash; T076)</h2>
-                        <p class="text-xs sm:text-sm text-slate-500">Katalog lengkap 76 tugasan SK Seri Chantek mengikut 14 kategori rasmi sekolah. Pentadbir boleh menukar guru dilantik terus pada jadual.</p>
+                        <h2 class="text-base font-extrabold text-slate-900">Senarai Induk Tugasan &amp; Jawatankuasa</h2>
+                        <p class="text-xs text-slate-500">Memaparkan <strong id="filteredTasksCounter">76</strong> tugasan rasmi sekolah</p>
                     </div>
-                    <button onclick="openTaskModal()" class="admin-only hidden inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-brand-600 text-white text-xs sm:text-sm font-semibold rounded-xl hover:bg-brand-700 transition shadow-sm shrink-0">
+                    <button onclick="openTaskModal()" class="admin-only hidden inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-brand-600 hover:bg-brand-700 text-white shadow-sm transition">
                         <i data-lucide="plus" class="w-4 h-4"></i>
                         Tambah Tugasan Baharu
                     </button>
                 </div>
 
-                <!-- Penapis Jadual Tugasan -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-3 border-t border-slate-100">
-                    <div class="relative">
-                        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-2.5"></i>
-                        <input type="text" id="searchTaskInput" oninput="renderTasksTable()" placeholder="Cari ID, tugasan, opsyen atau guru..." class="w-full pl-9 pr-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
-                    </div>
-                    <div>
-                        <select id="filterTaskCategory" onchange="renderTasksTable()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
-                            <option value="all">Semua Kategori (14 Bidang)</option>
-                        </select>
-                    </div>
-                    <div>
-                        <select id="filterTaskStatus" onchange="renderTasksTable()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
-                            <option value="all">Semua Status Pengesahan</option>
-                            <option value="Disahkan">Disahkan</option>
-                            <option value="Cadangan">Cadangan</option>
-                        </select>
-                    </div>
-                    <div>
-                        <select id="filterTaskTeacher" onchange="renderTasksTable()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
-                            <option value="all">Semua Guru Dilantik</option>
-                            <option value="unassigned">Belum Diagihkan</option>
-                        </select>
-                    </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                    <input type="text" id="searchTaskInput" oninput="renderTasksTable()" placeholder="Cari ID, nama tugas atau guru..." class="px-3 py-2 border border-slate-300 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    <select id="filterTaskCategory" onchange="renderTasksTable()" class="px-3 py-2 border border-slate-300 rounded-xl text-xs font-semibold bg-white"></select>
+                    <select id="filterTaskTeacher" onchange="renderTasksTable()" class="px-3 py-2 border border-slate-300 rounded-xl text-xs font-semibold bg-white"></select>
+                    <select id="filterTaskStatus" onchange="renderTasksTable()" class="px-3 py-2 border border-slate-300 rounded-xl text-xs font-semibold bg-white">
+                        <option value="all">Semua Status</option>
+                        <option value="Disahkan">Disahkan</option>
+                        <option value="Cadangan">Cadangan</option>
+                    </select>
                 </div>
-            </div>
 
-            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
-                <div class="px-5 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between text-xs text-slate-600">
-                    <span>Memaparkan <strong id="filteredTasksCounter">76</strong> tugasan</span>
-                    <span class="hidden sm:inline">Skala Pemberatan: 1 (Ringan) hingga 10 (Sangat Berat)</span>
-                </div>
                 <div class="overflow-x-auto">
-                    <table class="min-w-full divide-y divide-slate-200">
-                        <thead class="bg-slate-50">
+                    <table class="min-w-full divide-y divide-slate-200 text-left">
+                        <thead class="bg-slate-50 text-[11px] font-bold text-slate-600 uppercase">
                             <tr>
-                                <th class="px-4 py-3 text-left text-[11px] font-bold text-slate-600 uppercase tracking-wider w-20">ID</th>
-                                <th class="px-4 py-3 text-left text-[11px] font-bold text-slate-600 uppercase tracking-wider">Nama Tugasan & Kelayakan Khas</th>
-                                <th class="px-4 py-3 text-left text-[11px] font-bold text-slate-600 uppercase tracking-wider">Kategori Bidang</th>
-                                <th class="px-4 py-3 text-left text-[11px] font-bold text-slate-600 uppercase tracking-wider w-32">Pemberat</th>
-                                <th class="px-4 py-3 text-left text-[11px] font-bold text-slate-600 uppercase tracking-wider min-w-[240px]">Guru Dilantik</th>
-                                <th class="px-4 py-3 text-center text-[11px] font-bold text-slate-600 uppercase tracking-wider">Pengesahan</th>
-                                <th class="admin-only hidden px-4 py-3 text-right text-[11px] font-bold text-slate-600 uppercase tracking-wider">Tindakan</th>
+                                <th class="px-4 py-3">ID</th>
+                                <th class="px-4 py-3">Nama Tugasan / Jawatankuasa</th>
+                                <th class="px-4 py-3">Bidang / Kategori</th>
+                                <th class="px-4 py-3">Pemberatan</th>
+                                <th class="px-4 py-3 min-w-[220px]">Guru Dilantik</th>
+                                <th class="px-4 py-3 text-center">Status</th>
+                                <th class="admin-only hidden px-4 py-3 text-right">Tindakan</th>
                             </tr>
                         </thead>
-                        <tbody id="tasksTableBody" class="bg-white divide-y divide-slate-200">
-                            <!-- Dijana oleh JS -->
-                        </tbody>
+                        <tbody id="tasksTableBody" class="divide-y divide-slate-100"></tbody>
                     </table>
                 </div>
             </div>
         </section>
 
-        <!-- ================================================================= -->
-        <!-- TAB 3: DIREKTORI & BEBAN GURU (19 GURU) -->
-        <!-- ================================================================= -->
-        <section id="section-teachers" class="hidden space-y-5">
-            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <!-- TAB 3: DIREKTORI GURU -->
+        <section id="section-teachers" class="hidden space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3 bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs">
                 <div>
-                    <h2 class="text-lg font-bold text-slate-900">Direktori & Kapasiti Beban Guru (G001 &ndash; G019)</h2>
-                    <p class="text-xs sm:text-sm text-slate-500">Semakan profil, jawatan, opsyen, had beban individu, dan penjanaan surat perlantikan setiap guru SK Seri Chantek.</p>
+                    <h2 class="text-base font-extrabold text-slate-900">Direktori Guru &amp; Kapasiti Beban</h2>
+                    <p class="text-xs text-slate-500">Senarai penuh warga pendidik SK Seri Chantek beserta ringkasan mata pemberatan</p>
                 </div>
-                <button onclick="openTeacherModal()" class="admin-only hidden inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-brand-600 text-white text-xs sm:text-sm font-semibold rounded-xl hover:bg-brand-700 transition shadow-sm shrink-0">
+                <button onclick="openTeacherModal()" class="admin-only hidden inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-brand-600 hover:bg-brand-700 text-white shadow-sm transition">
                     <i data-lucide="user-plus" class="w-4 h-4"></i>
                     Tambah Guru Baharu
                 </button>
             </div>
-
-            <div id="teachersDirectoryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                <!-- Dijana oleh JS -->
-            </div>
+            <div id="teachersDirectoryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
         </section>
 
-        <!-- ================================================================= -->
-        <!-- TAB 4: MATRIKS AGIHAN MENGIKUT BIDANG (14 KATEGORI RASMI) -->
-        <!-- ================================================================= -->
-        <section id="section-matrix" class="hidden space-y-5">
-            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
-                <h2 class="text-lg font-bold text-slate-900">Matriks Agihan Mengikut 14 Bidang Rasmi Sekolah (K01 &ndash; K14)</h2>
-                <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Semakan liputan jawatankuasa, jumlah tugasan, peratusan agihan, dan jumlah mata pemberatan bagi setiap bidang utama sekolah.</p>
-            </div>
-
-            <div id="categoryMatrixGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <!-- Dijana oleh JS -->
-            </div>
+        <!-- TAB 4: MATRIKS BIDANG -->
+        <section id="section-matrix" class="hidden space-y-4">
+            <div id="categoryMatrixGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
         </section>
 
-        <!-- ================================================================= -->
-        <!-- TAB 5: PENJANA SURAT PERLANTIKAN TUGAS RASMI -->
-        <!-- ================================================================= -->
-        <section id="section-letters" class="hidden space-y-5">
-            <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200 shadow-sm space-y-5 no-print">
-                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+        <!-- TAB 5: SURAT PERLANTIKAN RASMI A4 -->
+        <section id="section-letters" class="hidden space-y-4">
+            <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-2xs space-y-4 no-print">
+                <div class="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                        <div class="flex items-center gap-2">
-                            <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-emerald-100 text-emerald-800">DOKUMEN RASMI</span>
-                            <h2 class="text-lg font-bold text-slate-900">Penjana Surat Perlantikan Tugas Guru</h2>
-                        </div>
-                        <p class="text-xs sm:text-sm text-slate-500 mt-1">Pilih guru individu atau jana semua 19 surat secara pukal berdasarkan data agihan terkini SK Seri Chantek (JBA0010).</p>
+                        <h2 class="text-base font-extrabold text-slate-900">Penjana Surat Perlantikan Tugas Rasmi (Format A4)</h2>
+                        <p class="text-xs text-slate-500">Pilih guru individu atau cetak pukal kesemua 19 surat perlantikan rasmi sekaligus</p>
                     </div>
-                    <div class="flex flex-wrap items-center gap-2.5">
-                        <button onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2.5 bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-bold rounded-xl transition shadow-sm">
-                            <i data-lucide="printer" class="w-4 h-4"></i>
-                            Cetak / Simpan PDF
-                        </button>
-                    </div>
+                    <button onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm transition">
+                        <i data-lucide="printer" class="w-4 h-4"></i>
+                        Cetak / Simpan PDF (A4)
+                    </button>
                 </div>
 
-                <!-- Tetapan Butiran Surat -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 mb-1">Mod Cetakan / Penerima</label>
-                        <select id="letterTeacherSelect" onchange="renderLettersPreview()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-brand-500">
-                            <option value="G001">G001 - EN. AHMAD HARIZ AIMAN</option>
-                        </select>
+                        <label class="block font-bold text-slate-700 mb-1">Pilihan Guru / Cetakan Pukal</label>
+                        <select id="letterTeacherSelect" onchange="renderLettersPreview()" class="w-full px-3 py-2 border border-slate-300 rounded-xl font-semibold bg-white"></select>
                     </div>
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 mb-1">No. Rujukan Fail Sekolah</label>
-                        <input type="text" id="letterRefInput" value="JBA0010.100-1/4/2 (   )" oninput="renderLettersPreview()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm font-mono focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <label class="block font-bold text-slate-700 mb-1">No. Rujukan Fail</label>
+                        <input type="text" id="letterRefInput" oninput="renderLettersPreview()" value="JBA0010.100-1/4/2 (   )" class="w-full px-3 py-2 border border-slate-300 rounded-xl">
                     </div>
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 mb-1">Tarikh Surat Rasmi</label>
-                        <input type="text" id="letterDateInput" value="28 November 2026" oninput="renderLettersPreview()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <label class="block font-bold text-slate-700 mb-1">Tarikh Surat</label>
+                        <input type="text" id="letterDateInput" oninput="renderLettersPreview()" value="28 November 2026" class="w-full px-3 py-2 border border-slate-300 rounded-xl">
                     </div>
                     <div>
-                        <label class="block text-xs font-bold text-slate-700 mb-1">Sesi / Tahun Persekolahan</label>
-                        <input type="text" id="letterSessionInput" value="SESI PERSEKOLAHAN 2026 / 2027" oninput="renderLettersPreview()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm font-semibold uppercase focus:outline-none focus:ring-2 focus:ring-brand-500">
+                        <label class="block font-bold text-slate-700 mb-1">Sesi Persekolahan</label>
+                        <input type="text" id="letterSessionInput" oninput="renderLettersPreview()" value="SESI PERSEKOLAHAN 2026 / 2027" class="w-full px-3 py-2 border border-slate-300 rounded-xl">
                     </div>
-                    <div class="sm:col-span-2">
-                        <label class="block text-xs font-bold text-slate-700 mb-1">Nama Guru Besar (Penandatangan)</label>
-                        <input type="text" id="letterPrincipalNameInput" value="ZAINAL BIN MOHTAR" oninput="renderLettersPreview()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm font-semibold uppercase focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    <div>
+                        <label class="block font-bold text-slate-700 mb-1">Nama Guru Besar (Tandatangan)</label>
+                        <input type="text" id="letterPrincipalNameInput" oninput="renderLettersPreview()" value="ZAINAL BIN MOHTAR" class="w-full px-3 py-2 border border-slate-300 rounded-xl">
                     </div>
-                    <div class="sm:col-span-2">
-                        <label class="block text-xs font-bold text-slate-700 mb-1">Alamat Rasmi Sekolah</label>
-                        <input type="text" id="letterAddressInput" value="SK Seri Chantek, 83500 Parit Sulong, Batu Pahat, Johor Darul Ta'zim" oninput="renderLettersPreview()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    <div>
+                        <label class="block font-bold text-slate-700 mb-1">Alamat Rasmi Sekolah</label>
+                        <input type="text" id="letterAddressInput" oninput="renderLettersPreview()" value="SK Seri Chantek, 83500 Parit Sulong, Batu Pahat, Johor Darul Ta'zim" class="w-full px-3 py-2 border border-slate-300 rounded-xl">
                     </div>
                 </div>
             </div>
-
-            <!-- Kawasan Pratonton & Cetakan Surat Rasmi -->
-            <div id="letterPrintArea" class="space-y-6">
-                <!-- Kandungan Surat A4 Dijana Secara Dinamik -->
-            </div>
+            <div id="letterPrintArea" class="space-y-6"></div>
         </section>
-
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-white border-t border-slate-200 py-4 mt-8 no-print">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
-            <p>&copy; 2026 <strong>SK Seri Chantek (Kod Sekolah: JBA0010 / 4303)</strong> &bull; Hidup Berbakti.</p>
-            <p>Kata Laluan Mod Pentadbir: <code class="bg-slate-100 px-1.5 py-0.5 rounded font-mono text-slate-700 font-semibold">jba0010</code></p>
-        </div>
-    </footer>
-
-    <!-- ===================================================================== -->
-    <!-- MODAL 1: PENGESAHAN PIN MOD PENTADBIR -->
-    <!-- ===================================================================== -->
+    <!-- MODAL LOG MASUK PENTADBIR -->
     <div id="pinModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
-        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-xl border border-slate-100">
-            <div class="flex items-center justify-between mb-4">
-                <div class="flex items-center gap-2.5">
-                    <div class="p-2 bg-brand-50 text-brand-600 rounded-xl">
-                        <i data-lucide="shield-check" class="w-5 h-5"></i>
-                    </div>
-                    <h3 class="text-base font-bold text-slate-900">Akses Mod Pentadbir</h3>
-                </div>
-                <button onclick="closeModal('pinModal')" class="text-slate-400 hover:text-slate-600 p-1 rounded-lg">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-xl border border-slate-100 space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="text-base font-extrabold text-slate-900">Pengesahan Mod Pentadbir</h3>
+                <button onclick="closeModal('pinModal')" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
             </div>
-            <p class="text-xs text-slate-600 mb-4 leading-relaxed">Masukkan kata laluan Pentadbir SK Seri Chantek untuk membuka akses penuh penyuntingan agihan tugasan dan pemberatan.</p>
-            <form onsubmit="verifyAdminPin(event)" class="space-y-4">
+            <form onsubmit="verifyAdminPin(event)" class="space-y-3">
                 <div>
-                    <input type="password" id="adminPinInput" maxlength="20" placeholder="Masukkan kata laluan" class="w-full px-4 py-2.5 text-center tracking-widest text-lg font-bold border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500" required>
-                    <p id="pinErrorMsg" class="hidden text-xs text-rose-600 mt-1.5 text-center font-medium">Kata laluan tidak sah. Sila cuba lagi.</p>
+                    <label class="block text-xs font-bold text-slate-700 mb-1">Masukkan Kata Laluan Pentadbir</label>
+                    <input type="password" id="adminPinInput" placeholder="Masukkan kata laluan..." class="w-full px-3 py-2.5 border border-slate-300 rounded-xl text-sm font-mono focus:outline-none focus:ring-2 focus:ring-brand-500" required>
                 </div>
-                <div class="flex items-center gap-2">
-                    <button type="button" onclick="quickAdminBypass()" class="flex-1 py-2.5 px-3 text-xs font-semibold text-brand-700 bg-brand-50 hover:bg-brand-100 rounded-xl transition">
-                        Masuk Pantas
-                    </button>
-                    <button type="submit" class="flex-1 py-2.5 px-4 text-xs sm:text-sm font-semibold text-white bg-brand-600 hover:bg-brand-700 rounded-xl transition shadow-sm">
-                        Sahkan
-                    </button>
-                </div>
+                <button type="submit" class="w-full py-2.5 rounded-xl text-xs font-bold bg-[#122d5c] hover:bg-brand-800 text-white transition">Sahkan &amp; Aktifkan Mod Pentadbir</button>
             </form>
         </div>
     </div>
 
-    <!-- ===================================================================== -->
-    <!-- MODAL 2: TAMBAH / EDIT GURU & AGIHAN TUGASAN -->
-    <!-- ===================================================================== -->
-    <div id="teacherModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
-        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-xl border border-slate-100">
-            <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between">
-                <h3 id="teacherModalTitle" class="text-base sm:text-lg font-bold text-slate-900">Edit Maklumat & Agihan Guru</h3>
-                <button onclick="closeModal('teacherModal')" class="text-slate-400 hover:text-slate-600 p-1 rounded-lg">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-
-            <form id="teacherForm" onsubmit="saveTeacher(event)" class="flex-1 overflow-y-auto p-6 space-y-5">
-                <input type="hidden" id="teacherOriginalIdInput">
-                
-                <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
-                    <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">ID Guru *</label>
-                        <input type="text" id="teacherIdInput" required placeholder="G020" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm font-mono uppercase focus:ring-2 focus:ring-brand-500 focus:outline-none">
+    <!-- MODAL PERINCIAN TUGAS GURU -->
+    <div id="viewTeacherModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+        <div class="bg-white rounded-2xl max-w-xl w-full max-h-[90vh] flex flex-col shadow-xl border border-slate-100 overflow-hidden">
+            <div class="px-6 py-4 bg-slate-900 text-white flex items-center justify-between">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span id="viewTeacherIdBadge" class="px-2 py-0.5 rounded bg-amber-400 text-slate-950 font-mono text-xs font-extrabold">G001</span>
+                        <span id="viewTeacherStatusBadge" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">Seimbang</span>
                     </div>
-                    <div class="sm:col-span-3">
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Penuh Guru *</label>
-                        <input type="text" id="teacherNameInput" required placeholder="EN. AHMAD BIN ALI" class="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-sm uppercase focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                    <h3 id="viewTeacherName" class="text-base font-extrabold mt-1">Nama Guru</h3>
+                    <p id="viewTeacherMeta" class="text-xs text-slate-300">Jawatan • Opsyen</p>
+                </div>
+                <button onclick="closeModal('viewTeacherModal')" class="text-slate-300 hover:text-white"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <div class="p-6 space-y-4 overflow-y-auto">
+                <div class="grid grid-cols-3 gap-3 text-center">
+                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="text-[11px] text-slate-500">Jumlah Mata</div>
+                        <div id="viewTeacherPoints" class="text-lg font-extrabold text-slate-900">0</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="text-[11px] text-slate-500">Had Maksimum</div>
+                        <div id="viewTeacherMaxLoad" class="text-lg font-extrabold text-slate-900">30</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="text-[11px] text-slate-500">Baki Kapasiti</div>
+                        <div id="viewTeacherBalance" class="text-lg font-extrabold text-emerald-600">+0</div>
+                    </div>
+                </div>
+                <div id="viewTeacherTasksList" class="space-y-2"></div>
+            </div>
+            <div class="px-6 py-3 bg-slate-50 border-t border-slate-200 flex items-center justify-end gap-2">
+                <button id="btnPrintLetterFromView" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white">Surat Perlantikan</button>
+                <button id="btnSwitchToEditFromView" class="hidden px-3.5 py-2 rounded-xl text-xs font-bold bg-brand-600 hover:bg-brand-700 text-white">Edit Agihan Guru</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL TAMBAH / EDIT GURU -->
+    <div id="teacherModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-xl border border-slate-100 overflow-hidden">
+            <div class="px-6 py-4 bg-[#122d5c] text-white flex items-center justify-between">
+                <h3 id="teacherModalTitle" class="text-base font-extrabold">Edit Maklumat &amp; Agihan Guru</h3>
+                <button onclick="closeModal('teacherModal')" class="text-blue-200 hover:text-white"><i data-lucide="x" class="w-5 h-5"></i></button>
+            </div>
+            <form onsubmit="saveTeacher(event)" class="p-6 space-y-4 overflow-y-auto text-xs">
+                <input type="hidden" id="teacherOriginalIdInput">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-700 mb-1">ID Guru</label>
+                        <input type="text" id="teacherIdInput" required class="w-full px-3 py-2 border border-slate-300 rounded-xl font-mono font-bold">
                     </div>
                     <div class="sm:col-span-2">
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Jawatan *</label>
-                        <input type="text" id="teacherPositionInput" required placeholder="GURU PENOLONG" class="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-sm uppercase focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                        <label class="block font-bold text-slate-700 mb-1">Nama Penuh Guru</label>
+                        <input type="text" id="teacherNameInput" required class="w-full px-3 py-2 border border-slate-300 rounded-xl font-bold">
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Opsyen *</label>
-                        <input type="text" id="teacherOptionInput" required placeholder="MATEMATIK" class="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-sm uppercase focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                        <label class="block font-bold text-slate-700 mb-1">Jawatan</label>
+                        <input type="text" id="teacherPositionInput" required class="w-full px-3 py-2 border border-slate-300 rounded-xl">
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Had Beban (Mata) *</label>
-                        <input type="number" id="teacherMaxLoadInput" min="5" max="100" value="30" required oninput="updateModalLiveWeight()" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm font-bold text-center focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                        <label class="block font-bold text-slate-700 mb-1">Opsyen Dominan</label>
+                        <input type="text" id="teacherOptionInput" required class="w-full px-3 py-2 border border-slate-300 rounded-xl">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-700 mb-1">Had Beban Maksimum</label>
+                        <input type="number" id="teacherMaxLoadInput" min="10" max="60" value="30" onchange="updateModalLiveWeight()" required class="w-full px-3 py-2 border border-slate-300 rounded-xl font-bold">
                     </div>
                 </div>
-
-                <!-- Senarai Semak Tugasan -->
-                <div class="border-t border-slate-200 pt-4">
-                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <div>
-                            <h4 class="text-sm font-bold text-slate-900">Senarai Tugasan Diagihkan</h4>
-                            <p class="text-xs text-slate-500">Tandakan tugasan untuk guru ini (tugasan milik guru lain akan dipindahkan secara automatik)</p>
-                        </div>
-                        <div id="modalLiveWeightBadge" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-800 border border-slate-200">
-                            Jumlah: 0 / 30 mata
-                        </div>
+                <div class="border-t border-slate-200 pt-3 space-y-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="font-extrabold text-slate-800">Pilih Tugasan Rasmi Guru Ini:</span>
+                        <span id="modalLiveWeightBadge" class="px-3 py-1.5 rounded-xl text-xs font-bold border bg-emerald-50 text-emerald-800 border-emerald-200">Jumlah: 0 / 30 mata</span>
                     </div>
-
-                    <input type="text" id="modalTaskSearch" oninput="filterModalTasks()" placeholder="Tapis kod, nama tugasan atau kategori..." class="w-full px-3 py-2 mb-3 border border-slate-200 rounded-xl text-xs focus:outline-none focus:border-brand-500">
-
-                    <div id="modalTaskChecklist" class="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-60 overflow-y-auto p-1">
-                        <!-- Dijana oleh JS -->
-                    </div>
+                    <input type="text" id="modalTaskSearch" oninput="filterModalTasks()" placeholder="Tapis senarai tugasan..." class="w-full px-3 py-2 border border-slate-300 rounded-xl">
+                    <div id="modalTaskChecklist" class="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-56 overflow-y-auto p-1"></div>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button type="button" onclick="closeModal('teacherModal')" class="px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700">Batal</button>
+                    <button type="submit" class="px-4 py-2 rounded-xl font-bold bg-brand-600 hover:bg-brand-700 text-white">Simpan Maklumat Guru</button>
                 </div>
             </form>
-
-            <div class="px-6 py-4 border-t border-slate-200 bg-slate-50 rounded-b-2xl flex items-center justify-end gap-3">
-                <button type="button" onclick="closeModal('teacherModal')" class="px-4 py-2 text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 rounded-xl hover:bg-slate-50">
-                    Batal
-                </button>
-                <button type="submit" form="teacherForm" class="px-5 py-2 text-xs sm:text-sm font-semibold text-white bg-brand-600 rounded-xl hover:bg-brand-700 shadow-sm">
-                    Simpan Perubahan
-                </button>
-            </div>
         </div>
     </div>
 
-    <!-- ===================================================================== -->
-    <!-- MODAL 3: TAMBAH / EDIT TUGASAN & PEMBERATAN -->
-    <!-- ===================================================================== -->
+    <!-- MODAL TAMBAH / EDIT TUGASAN -->
     <div id="taskModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
-        <div class="bg-white rounded-2xl max-w-md w-full shadow-xl border border-slate-100">
-            <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between">
-                <h3 id="taskModalTitle" class="text-base sm:text-lg font-bold text-slate-900">Tambah Tugasan Baharu</h3>
-                <button onclick="closeModal('taskModal')" class="text-slate-400 hover:text-slate-600 p-1 rounded-lg">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl border border-slate-100 space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 id="taskModalTitle" class="text-base font-extrabold text-slate-900">Edit Tugasan &amp; Pemberatan</h3>
+                <button onclick="closeModal('taskModal')" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
             </div>
-
-            <form id="taskForm" onsubmit="saveTask(event)" class="p-6 space-y-4">
+            <form onsubmit="saveTask(event)" class="space-y-3 text-xs">
                 <input type="hidden" id="taskOriginalIdInput">
-                
-                <div class="grid grid-cols-3 gap-3">
+                <div class="grid grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">ID Tugasan *</label>
-                        <input type="text" id="taskIdInput" required placeholder="T077" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm font-mono uppercase focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                        <label class="block font-bold text-slate-700 mb-1">ID Tugasan</label>
+                        <input type="text" id="taskIdInput" required class="w-full px-3 py-2 border border-slate-300 rounded-xl font-mono font-bold">
                     </div>
-                    <div class="col-span-2">
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Status Pengesahan *</label>
-                        <select id="taskStatusInput" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                    <div>
+                        <label class="block font-bold text-slate-700 mb-1">Status Agihan</label>
+                        <select id="taskStatusInput" class="w-full px-3 py-2 border border-slate-300 rounded-xl font-semibold bg-white">
                             <option value="Disahkan">Disahkan</option>
                             <option value="Cadangan">Cadangan</option>
                         </select>
                     </div>
                 </div>
-
                 <div>
-                    <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Tugasan / Jawatan *</label>
-                    <input type="text" id="taskNameInput" required placeholder="Contoh: Penyelaras Program Kecemerlangan" class="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                    <label class="block font-bold text-slate-700 mb-1">Nama Tugasan / Jawatankuasa</label>
+                    <input type="text" id="taskNameInput" required class="w-full px-3 py-2 border border-slate-300 rounded-xl font-semibold">
                 </div>
-
-                <div>
-                    <label class="block text-xs font-semibold text-slate-700 mb-1">Kategori Bidang (K01 &ndash; K14) *</label>
-                    <select id="taskCategoryInput" class="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:outline-none">
-                        <!-- Dijana oleh JS -->
-                    </select>
-                </div>
-
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Kelayakan Khas</label>
-                        <input type="text" id="taskQualificationInput" placeholder="Contoh: MATEMATIK" class="w-full px-3.5 py-2 border border-slate-300 rounded-xl text-sm uppercase focus:ring-2 focus:ring-brand-500 focus:outline-none">
+                        <label class="block font-bold text-slate-700 mb-1">Bidang / Kategori</label>
+                        <select id="taskCategoryInput" class="w-full px-3 py-2 border border-slate-300 rounded-xl font-semibold bg-white"></select>
                     </div>
                     <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Guru Dilantik</label>
-                        <select id="taskTeacherInput" class="w-full px-3 py-2 border border-slate-300 rounded-xl text-sm bg-white focus:ring-2 focus:ring-brand-500 focus:outline-none">
-                            <!-- Dijana oleh JS -->
-                        </select>
+                        <label class="block font-bold text-slate-700 mb-1">Kelayakan Khas</label>
+                        <input type="text" id="taskQualificationInput" value="SEMUA" class="w-full px-3 py-2 border border-slate-300 rounded-xl">
                     </div>
                 </div>
-
                 <div>
-                    <div class="flex items-center justify-between mb-1">
-                        <label class="block text-xs font-semibold text-slate-700">Pemberatan Tugas (Mata Beban) *</label>
-                        <span id="weightValueDisplay" class="px-2.5 py-0.5 bg-brand-50 text-brand-700 font-bold rounded-lg text-xs">5 Mata</span>
-                    </div>
-                    <input type="range" id="taskWeightInput" min="1" max="10" value="5" oninput="document.getElementById('weightValueDisplay').textContent = this.value + ' Mata'" class="w-full accent-brand-600 cursor-pointer">
-                    <div class="flex justify-between text-[10px] text-slate-400 mt-1">
-                        <span>1 (Ringan)</span>
-                        <span>5 (Sederhana)</span>
-                        <span>10 (Sangat Berat)</span>
-                    </div>
+                    <label class="block font-bold text-slate-700 mb-1">Guru Dilantik</label>
+                    <select id="taskTeacherInput" class="w-full px-3 py-2 border border-slate-300 rounded-xl font-semibold bg-white"></select>
                 </div>
-
-                <div class="pt-2 flex items-center justify-end gap-3">
-                    <button type="button" onclick="closeModal('taskModal')" class="px-4 py-2 text-xs sm:text-sm font-semibold text-slate-700 bg-white border border-slate-300 rounded-xl hover:bg-slate-50">
-                        Batal
-                    </button>
-                    <button type="submit" class="px-5 py-2 text-xs sm:text-sm font-semibold text-white bg-brand-600 rounded-xl hover:bg-brand-700 shadow-sm">
-                        Simpan Tugasan
-                    </button>
+                <div>
+                    <div class="flex justify-between font-bold text-slate-700 mb-1">
+                        <span>Pemberatan Beban Kerja (1 - 10 Mata)</span>
+                        <span id="weightValueDisplay" class="text-brand-700">5 Mata</span>
+                    </div>
+                    <input type="range" id="taskWeightInput" min="1" max="10" value="5" oninput="document.getElementById('weightValueDisplay').textContent = this.value + ' Mata'" class="w-full accent-brand-600">
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button type="button" onclick="closeModal('taskModal')" class="px-4 py-2 rounded-xl font-bold bg-slate-100 text-slate-700">Batal</button>
+                    <button type="submit" class="px-4 py-2 rounded-xl font-bold bg-brand-600 hover:bg-brand-700 text-white">Simpan Tugasan</button>
                 </div>
             </form>
         </div>
     </div>
 
-    <!-- ===================================================================== -->
-    <!-- MODAL 4: PERINCIAN PROFIL & SENARAI TUGASAN GURU -->
-    <!-- ===================================================================== -->
-    <div id="viewTeacherModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
-        <div class="bg-white rounded-2xl max-w-lg w-full shadow-xl border border-slate-100 overflow-hidden">
-            <div class="px-6 py-4 bg-slate-900 text-white flex items-center justify-between">
-                <div>
-                    <span id="viewTeacherIdBadge" class="text-[10px] font-mono font-bold bg-brand-600 text-white px-2 py-0.5 rounded">G001</span>
-                    <h3 id="viewTeacherName" class="text-base font-bold mt-1">Nama Guru</h3>
-                    <p id="viewTeacherMeta" class="text-xs text-slate-300">Jawatan &bull; Opsyen</p>
-                </div>
-                <button onclick="closeModal('viewTeacherModal')" class="text-slate-400 hover:text-white p-1 rounded-lg">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-            <div class="p-6 space-y-4">
-                <div class="grid grid-cols-3 gap-2.5 p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-center">
-                    <div>
-                        <span class="block text-[11px] text-slate-500">Jumlah Mata</span>
-                        <span id="viewTeacherPoints" class="text-lg font-extrabold text-slate-900">0</span>
-                    </div>
-                    <div class="border-x border-slate-200">
-                        <span class="block text-[11px] text-slate-500">Had Beban</span>
-                        <span id="viewTeacherMaxLoad" class="text-lg font-extrabold text-slate-700">30</span>
-                    </div>
-                    <div>
-                        <span class="block text-[11px] text-slate-500">Baki Kapasiti</span>
-                        <span id="viewTeacherBalance" class="text-lg font-extrabold text-emerald-600">+30</span>
-                    </div>
-                </div>
-                <div>
-                    <div class="flex items-center justify-between mb-2">
-                        <h4 class="text-xs font-bold text-slate-600 uppercase tracking-wider">Senarai Tugasan Dipegang</h4>
-                        <span id="viewTeacherStatusBadge" class="px-2.5 py-0.5 rounded-full text-xs font-semibold">Seimbang</span>
-                    </div>
-                    <div id="viewTeacherTasksList" class="space-y-2 max-h-64 overflow-y-auto pr-1">
-                        <!-- Dijana oleh JS -->
-                    </div>
-                </div>
-            </div>
-            <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex flex-wrap justify-end gap-2">
-                <button id="btnPrintLetterFromView" class="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-emerald-600 rounded-xl hover:bg-emerald-700">
-                    <i data-lucide="file-signature" class="w-3.5 h-3.5"></i>
-                    Jana Surat Perlantikan
-                </button>
-                <button id="btnSwitchToEditFromView" class="hidden px-4 py-2 text-xs font-semibold text-white bg-brand-600 rounded-xl hover:bg-brand-700">
-                    Edit Agihan
-                </button>
-                <button onclick="closeModal('viewTeacherModal')" class="px-4 py-2 text-xs font-semibold text-slate-700 bg-white border border-slate-300 rounded-xl hover:bg-slate-50">
-                    Tutup
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================================================================== -->
-    <!-- MODAL 5: PENGESAHAN TINDAKAN -->
-    <!-- ===================================================================== -->
+    <!-- MODAL PENGESAHAN -->
     <div id="confirmModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
-        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-xl border border-slate-100">
-            <div class="flex items-center gap-3 mb-3">
-                <div class="p-2.5 bg-rose-100 text-rose-600 rounded-xl">
-                    <i data-lucide="alert-triangle" class="w-5 h-5"></i>
-                </div>
-                <h3 id="confirmModalTitle" class="text-base font-bold text-slate-900">Sahkan Tindakan</h3>
-            </div>
-            <p id="confirmModalMessage" class="text-xs text-slate-600 mb-5 leading-relaxed">Adakah anda pasti?</p>
-            <div class="flex items-center justify-end gap-2">
-                <button onclick="closeModal('confirmModal')" class="px-4 py-2 text-xs font-semibold text-slate-700 bg-white border border-slate-300 rounded-xl hover:bg-slate-50">
-                    Batal
-                </button>
-                <button id="confirmModalActionBtn" class="px-4 py-2 text-xs font-semibold text-white bg-rose-600 rounded-xl hover:bg-rose-700 shadow-sm">
-                    Ya, Teruskan
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================================================================== -->
-    <!-- MODAL 6: PENYEGERAKAN DUA HALA GOOGLE SHEETS (APPS SCRIPT API) -->
-    <!-- ===================================================================== -->
-    <div id="sheetSyncModal" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 no-print">
-        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-xl border border-slate-100">
-            <div class="px-6 py-4 bg-[#122d5c] text-white rounded-t-2xl flex items-center justify-between">
-                <div class="flex items-center gap-2.5">
-                    <i data-lucide="sheet" class="w-5 h-5 text-emerald-400"></i>
-                    <div>
-                        <h3 class="text-base font-bold">Bina &amp; Segerak Link Google Sheet Baharu</h3>
-                        <p class="text-[11px] text-blue-200">Auto-bina helaian GURU, TUGAS, AGIHAN &amp; DASHBOARD serta kemas kini automatik</p>
-                    </div>
-                </div>
-                <button onclick="closeModal('sheetSyncModal')" class="text-blue-200 hover:text-white p-1 rounded-lg">
-                    <i data-lucide="x" class="w-5 h-5"></i>
-                </button>
-            </div>
-
-            <div class="flex-1 overflow-y-auto p-6 space-y-4 text-xs">
-                <!-- Langkah Pantas Bina Google Sheet Baharu -->
-                <div class="p-3.5 rounded-xl bg-blue-50 border border-blue-200 text-blue-950 space-y-1.5">
-                    <p class="font-bold text-blue-900 flex items-center gap-1.5">
-                        <i data-lucide="list-ordered" class="w-4 h-4 text-blue-600"></i>
-                        Cara Bina Link Google Sheet Baharu (Auto-Update):
-                    </p>
-                    <ol class="list-decimal list-inside space-y-1 text-blue-900/90 leading-relaxed">
-                        <li>Buka <a href="https://sheets.new" target="_blank" class="underline font-bold text-blue-700">sheets.new</a> untuk mencipta fail Google Sheet kosong yang baharu.</li>
-                        <li>Klik menu <strong>Extensions &gt; Apps Script</strong>, padam kod sedia ada, dan tampal kod di bawah (klik <strong>Salin Kod</strong>).</li>
-                        <li>Klik <strong>Deploy &gt; New deployment &gt; Select type: Web app</strong>, tetapkan <em>Who has access</em> kepada <strong>Anyone</strong>, dan klik <strong>Deploy</strong>.</li>
-                        <li>Salin <strong>Web App URL</strong> baharu tersebut ke dalam kotak di bawah, klik <strong>Simpan URL &amp; Hantar Semua Data</strong>.</li>
-                    </ol>
-                </div>
-
-                <div>
-                    <label class="block font-bold text-slate-700 mb-1">URL Web App Google Apps Script Baharu *</label>
-                    <div class="flex gap-2">
-                        <input type="url" id="googleSheetWebhookInput" placeholder="https://script.google.com/macros/s/AKfycb.../exec" class="flex-1 px-3.5 py-2.5 border border-slate-300 rounded-xl font-mono text-xs focus:outline-none focus:ring-2 focus:ring-brand-500">
-                        <button type="button" onclick="clearSheetUrlInput()" class="px-3 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold rounded-xl transition" title="Kosongkan untuk tampal URL baharu">
-                            Kosongkan
-                        </button>
-                    </div>
-                    <div class="flex items-center justify-between mt-2">
-                        <label class="inline-flex items-center gap-2 cursor-pointer text-slate-700 font-semibold">
-                            <input type="checkbox" id="autoSyncCheckbox" checked class="rounded text-brand-600 focus:ring-brand-500">
-                            <span>Auto-update ke Google Sheet setiap kali tugasan / guru diubah</span>
-                        </label>
-                        <span id="lastSyncTimeBadge" class="text-[11px] text-slate-500 font-medium">Sedia untuk segerak</span>
-                    </div>
-                </div>
-
-                <div class="flex flex-wrap items-center gap-2 pt-1">
-                    <button onclick="saveAndInitializeNewSheet()" class="inline-flex items-center gap-1.5 px-4 py-2.5 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl transition shadow-sm">
-                        <i data-lucide="check-circle" class="w-4 h-4"></i>
-                        Simpan URL &amp; Hantar Semua Data
-                    </button>
-                    <button onclick="testSheetConnection()" class="inline-flex items-center gap-1.5 px-4 py-2.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold rounded-xl transition shadow-sm">
-                        <i data-lucide="wifi" class="w-4 h-4"></i>
-                        Uji Sambungan
-                    </button>
-                    <button onclick="pushDataToGoogleSheets(false)" class="inline-flex items-center gap-1.5 px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition shadow-sm">
-                        <i data-lucide="upload-cloud" class="w-4 h-4"></i>
-                        Kemas Kini Sekarang
-                    </button>
-                    <button onclick="openDirectSyncPopup()" class="inline-flex items-center gap-1.5 px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl transition shadow-sm">
-                        <i data-lucide="zap" class="w-4 h-4"></i>
-                        Paksa Hantar (Tab Baharu)
-                    </button>
-                    <a href="https://docs.google.com/spreadsheets/d/1Isas7pkKwMDNTj3GlavvGjeJf1n68aktiuhSPdrCIwU/edit" target="_blank" class="inline-flex items-center gap-1.5 px-4 py-2.5 bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-300 font-bold rounded-xl transition">
-                        <i data-lucide="external-link" class="w-4 h-4"></i>
-                        Buka Google Sheet
-                    </a>
-                    <button onclick="pullDataFromGoogleSheets(false)" class="inline-flex items-center gap-1.5 px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-white font-bold rounded-xl transition shadow-sm">
-                        <i data-lucide="download-cloud" class="w-4 h-4"></i>
-                        Tarik Data Dari Sheets
-                    </button>
-                    <button onclick="confirmResetDefaultData()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 font-bold rounded-xl transition">
-                        <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-                        Set Semula Data Asal
-                    </button>
-                </div>
-
-                <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950 text-[11px] leading-relaxed">
-                    <strong>Sumber Data Aktif:</strong> Sistem kini dikonfigurasi untuk membaca rekod terus daripada Google Sheet ID <code>1Isas7pkKwMDNTj3GlavvGjeJf1n68aktiuhSPdrCIwU</code> (helaian <code>GURU</code>, <code>TUGAS</code> &amp; <code>AGIHAN</code>) secara automatik semasa dibuka atau apabila butang <strong>Tarik Data Dari Sheets</strong> ditekan.
-                </div>
-
-                <!-- Hidden iframe & form untuk penghantaran data 100% dijamin sampai ke Google Apps Script -->
-                <iframe name="gsheetHiddenTarget" id="gsheetHiddenTarget" style="display:none;"></iframe>
-                <form id="gsheetHiddenForm" method="POST" target="gsheetHiddenTarget" style="display:none;">
-                    <input type="hidden" name="payload" id="gsheetHiddenPayload">
-                </form>
-
-                <div class="border-t border-slate-200 pt-3">
-                    <div class="flex items-center justify-between mb-1.5">
-                        <span class="font-bold text-slate-700">Kod Google Apps Script (Tampal dalam Extensions &gt; Apps Script):</span>
-                        <button onclick="copyAppsScriptCode()" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold rounded-lg transition shadow-2xs">
-                            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                            Salin Kod
-                        </button>
-                    </div>
-                    <textarea id="appsScriptSnippetBox" readonly rows="9" class="w-full p-3 bg-slate-900 text-emerald-300 font-mono text-[11px] rounded-xl border border-slate-700 focus:outline-none"></textarea>
-                </div>
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-xl border border-slate-100 space-y-4">
+            <h3 id="confirmModalTitle" class="text-base font-extrabold text-slate-900">Pengesahan</h3>
+            <p id="confirmModalMessage" class="text-xs text-slate-600 leading-relaxed"></p>
+            <div class="flex justify-end gap-2">
+                <button onclick="closeModal('confirmModal')" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700">Batal</button>
+                <button id="confirmModalActionBtn" class="px-4 py-2 rounded-xl text-xs font-bold bg-rose-600 hover:bg-rose-700 text-white">Ya, Teruskan</button>
             </div>
         </div>
     </div>
@@ -935,10 +690,8 @@
     <!-- SKRIP UTAMA APLIKASI & DATA RASMI SK SERI CHANTEK (JBA0010 / 4303) -->
     <!-- ===================================================================== -->
     <script>
-        const STORAGE_KEY = 'eagih_sk_seri_chantek_v1';
-        const SYNC_CONFIG_KEY = 'eagih_gsheet_sync_cfg_v4';
-        const TARGET_SPREADSHEET_ID = '1Isas7pkKwMDNTj3GlavvGjeJf1n68aktiuhSPdrCIwU';
-        const DEFAULT_GSHEET_URL = 'https://script.google.com/macros/s/AKfycbzNVL0NMt8Sa-3mmkqXkXPsnruKNwUd_q5-H4JEdr8mZ_J39UQbzbBU_-o3m0GM16LY/exec';
+        const STORAGE_KEY = 'eagih_sk_seri_chantek_standalone_v1';
+        const GH_CFG_KEY = 'eagih_github_sync_cfg_v1';
         const ADMIN_PIN = 'jba0010';
 
         const DEFAULT_DATA = {
@@ -1071,489 +824,173 @@
         };
 
         let workloadChartInstance = null;
+        let ghSyncTimer = null;
 
-        const APPS_SCRIPT_TEMPLATE = `function getTargetSpreadsheet() {
-  return SpreadsheetApp.openById("1Isas7pkKwMDNTj3GlavvGjeJf1n68aktiuhSPdrCIwU");
-}
-
-function getOrCreateSheet(ss, name) {
-  var sheet = ss.getSheetByName(name);
-  if (!sheet) {
-    sheet = ss.insertSheet(name);
-  }
-  return sheet;
-}
-
-function tulisKeSemuaHelaian(payload) {
-  var ss = getTargetSpreadsheet();
-  var teachers = payload.teachers || [];
-  var tasks = payload.tasks || [];
-
-  var sheetGuru = getOrCreateSheet(ss, "GURU");
-  var rowsGuru = [["ID_Guru", "Nama_Guru", "Jawatan", "Opsyen", "Status", "Had_Beban", "Jumlah_Tugas", "Jumlah_Mata", "Baki_Kapasiti"]];
-  teachers.forEach(function(g) {
-    var gTasks = tasks.filter(function(t) { return t.teacherId === g.id; });
-    var totalPts = gTasks.reduce(function(s, t) { return s + Number(t.weight || 0); }, 0);
-    var had = Number(g.maxLoad) || 30;
-    rowsGuru.push([g.id, g.name, g.position, g.option, g.status || "Aktif", had, gTasks.length, totalPts, had - totalPts]);
-  });
-  sheetGuru.clearContents();
-  sheetGuru.getRange(1, 1, rowsGuru.length, 9).setValues(rowsGuru);
-  sheetGuru.getRange(1, 1, 1, 9).setFontWeight("bold").setBackground("#122d5c").setFontColor("#ffffff");
-
-  var sheetTugas = getOrCreateSheet(ss, "TUGAS");
-  var rowsTugas = [["ID_Tugas", "Nama_Tugas", "Kategori", "Pemberat_1_10", "Kelayakan_Khas", "ID_Guru", "Nama_Guru", "Status_Agihan", "Kemaskini_Terakhir"]];
-  var nowStr = Utilities.formatDate(new Date(), "Asia/Kuala_Lumpur", "dd/MM/yyyy HH:mm:ss");
-  tasks.forEach(function(t) {
-    rowsTugas.push([t.id, t.name, t.category, Number(t.weight) || 5, t.qualification || "", t.teacherId || "", t.teacherName || "", t.status || "Disahkan", nowStr]);
-  });
-  sheetTugas.clearContents();
-  sheetTugas.getRange(1, 1, rowsTugas.length, 9).setValues(rowsTugas);
-  sheetTugas.getRange(1, 1, 1, 9).setFontWeight("bold").setBackground("#122d5c").setFontColor("#ffffff");
-
-  var sheetAgihan = getOrCreateSheet(ss, "AGIHAN");
-  var teacherMap = {};
-  teachers.forEach(function(g) { teacherMap[g.id] = g; });
-  var rowsAgihan = [["ID_Guru", "Nama_Guru", "Jawatan", "Kategori", "Pemberat", "Mata", "ID_Tugas", "Nama_Tugas"]];
-  tasks.forEach(function(t) {
-    if (t.teacherId && teacherMap[t.teacherId]) {
-      var g = teacherMap[t.teacherId];
-      rowsAgihan.push([g.id, g.name, g.position, t.category, Number(t.weight), Number(t.weight), t.id, t.name]);
-    }
-  });
-  sheetAgihan.clearContents();
-  sheetAgihan.getRange(1, 1, rowsAgihan.length, 8).setValues(rowsAgihan);
-  sheetAgihan.getRange(1, 1, 1, 8).setFontWeight("bold").setBackground("#15803d").setFontColor("#ffffff");
-
-  var sheetDash = getOrCreateSheet(ss, "DASHBOARD");
-  var totalAssigned = tasks.filter(function(t) { return !!t.teacherId; }).length;
-  var totalWeightAll = tasks.reduce(function(s, t) { return s + Number(t.weight || 0); }, 0);
-  var avgPts = teachers.length > 0 ? (totalWeightAll / teachers.length).toFixed(2) : 0;
-  var rowsDash = [
-    ["RINGKASAN EKSEKUTIF SK SERI CHANTEK (JBA0010)", "NILAI", "KEMASKINI: " + nowStr],
-    ["Jumlah Guru Aktif", teachers.length, ""],
-    ["Jumlah Tugasan Direkodkan", tasks.length, ""],
-    ["Tugasan Telah Diagih", totalAssigned, ""],
-    ["Tugasan Belum Diagih", tasks.length - totalAssigned, ""],
-    ["Jumlah Mata Beban Keseluruhan", totalWeightAll, ""],
-    ["Purata Mata Beban Guru", avgPts, ""]
-  ];
-  sheetDash.clearContents();
-  sheetDash.getRange(1, 1, rowsDash.length, 3).setValues(rowsDash);
-  sheetDash.getRange(1, 1, 1, 3).setFontWeight("bold").setBackground("#facc15").setFontColor("#0f172a");
-  return nowStr;
-}
-
-function doPost(e) {
-  try {
-    var raw = (e && e.parameter && e.parameter.payload) ? e.parameter.payload : (e && e.postData ? e.postData.contents : "{}");
-    var payload = JSON.parse(raw);
-    var nowStr = tulisKeSemuaHelaian(payload);
-    return HtmlService.createHtmlOutput('<div style="font-family:sans-serif;padding:24px;text-align:center;"><h2>&#10004; Berjaya Disimpan ke Google Sheet!</h2><p>Kemaskini pada: ' + nowStr + '</p></div>');
-  } catch (err) {
-    return HtmlService.createHtmlOutput('<div>Ralat: ' + err.toString() + '</div>');
-  }
-}
-
-function doGet(e) {
-  var ss = getTargetSpreadsheet();
-  var sheetName = ss.getName();
-  var mode = (e && e.parameter && e.parameter.mode) ? e.parameter.mode : "";
-  if (mode === "json") {
-    var sheetGuru = ss.getSheetByName("GURU");
-    var teachers = [];
-    if (sheetGuru && sheetGuru.getLastRow() > 1) {
-      var gRows = sheetGuru.getDataRange().getValues();
-      for (var g = 1; g < gRows.length; g++) {
-        if (!gRows[g][0]) continue;
-        teachers.push({
-          id: String(gRows[g][0]).trim(),
-          name: String(gRows[g][1] || "").trim(),
-          position: String(gRows[g][2] || "GURU PENOLONG").trim(),
-          option: String(gRows[g][3] || "UMUM").trim(),
-          status: String(gRows[g][4] || "Aktif").trim(),
-          maxLoad: Number(gRows[g][5]) || 30
-        });
-      }
-    }
-    var sheetTugas = ss.getSheetByName("TUGAS");
-    if (!sheetTugas) return ContentService.createTextOutput(JSON.stringify({ status: "empty", sheetName: sheetName, teachers: teachers, tasks: [] })).setMimeType(ContentService.MimeType.JSON);
-    var rows = sheetTugas.getDataRange().getValues();
-    var tasks = [];
-    for (var i = 1; i < rows.length; i++) {
-      if (!rows[i][0]) continue;
-      tasks.push({ id: String(rows[i][0]).trim(), name: String(rows[i][1]).trim(), category: String(rows[i][2]).trim(), weight: Number(rows[i][3]) || 5, qualification: String(rows[i][4] || "").trim(), teacherId: String(rows[i][5] || "").trim(), status: String(rows[i][7] || "Disahkan").trim() });
-    }
-    return ContentService.createTextOutput(JSON.stringify({ status: "success", sheetName: sheetName, teachers: teachers, tasks: tasks })).setMimeType(ContentService.MimeType.JSON);
-  }
-  return HtmlService.createHtmlOutput('<div style="font-family:Arial;padding:24px;text-align:center;"><h2>SAMBUNGAN API AKTIF</h2><p>' + sheetName + '</p></div>');
-}`;
-        function fetchSheetTabViaGviz(sheetName) {
-            return new Promise((resolve) => {
-                const cbName = 'gvizCb_' + sheetName.replace(/[^a-zA-Z0-9]/g, '') + '_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
-                const script = document.createElement('script');
-                const timeout = setTimeout(() => {
-                    delete window[cbName];
-                    script.remove();
-                    resolve(null);
-                }, 6000);
-
-                window[cbName] = function(resp) {
-                    clearTimeout(timeout);
-                    delete window[cbName];
-                    script.remove();
-                    if (!resp || resp.status !== 'ok' || !resp.table || !resp.table.rows) {
-                        resolve(null);
-                        return;
-                    }
-                    const rows = resp.table.rows.map(r => (r.c || []).map(cell => (cell && cell.v !== null && cell.v !== undefined) ? cell.v : ''));
-                    resolve(rows);
+        // =====================================================================
+        // PENGURUSAN GITHUB AUTO-SYNC (data.json) & SANDARAN JSON
+        // =====================================================================
+        function getGithubConfig() {
+            try {
+                const raw = localStorage.getItem(GH_CFG_KEY);
+                const parsed = raw ? JSON.parse(raw) : {};
+                return {
+                    owner: parsed.owner || 'zainalmohtar-ux',
+                    repo: parsed.repo || 'e-agih-tugas-jba0010',
+                    path: parsed.path || 'data.json',
+                    token: parsed.token || ''
                 };
-
-                script.src = `https://docs.google.com/spreadsheets/d/${TARGET_SPREADSHEET_ID}/gviz/tq?sheet=${encodeURIComponent(sheetName)}&tqx=responseHandler:${cbName}`;
-                script.onerror = () => {
-                    clearTimeout(timeout);
-                    delete window[cbName];
-                    script.remove();
-                    resolve(null);
-                };
-                document.body.appendChild(script);
-            });
+            } catch (e) {
+                return { owner: 'zainalmohtar-ux', repo: 'e-agih-tugas-jba0010', path: 'data.json', token: '' };
+            }
         }
 
-        async function pullViaPublicGviz(silent = false) {
-            const [guruRows, tugasRows, agihanRows] = await Promise.all([
-                fetchSheetTabViaGviz('GURU'),
-                fetchSheetTabViaGviz('TUGAS'),
-                fetchSheetTabViaGviz('AGIHAN')
-            ]);
-
-            let updated = false;
-
-            if (guruRows && guruRows.length > 0) {
-                const parsedTeachers = guruRows
-                    .filter(r => r[0] && String(r[0]).trim() !== 'ID_Guru' && /^G\d+/i.test(String(r[0]).trim()))
-                    .map(r => ({
-                        id: String(r[0]).trim().toUpperCase(),
-                        name: String(r[1] || '').trim().toUpperCase(),
-                        position: String(r[2] || 'GURU PENOLONG').trim().toUpperCase(),
-                        option: String(r[3] || 'UMUM').trim().toUpperCase(),
-                        status: String(r[4] || 'Aktif').trim(),
-                        maxLoad: Number(r[5]) || 30
-                    }));
-                if (parsedTeachers.length > 0) {
-                    appState.teachers = parsedTeachers;
-                    updated = true;
+        function updateGithubStatusUI(statusText = null, isOk = null) {
+            const cfg = getGithubConfig();
+            const pill = document.getElementById('ghStatusPill');
+            const btnLabel = document.getElementById('githubSyncBtnLabel');
+            if (cfg.token) {
+                if (pill) {
+                    pill.textContent = statusText || 'GitHub Auto-Sync Aktif';
+                    pill.className = `px-2 py-0.5 rounded-full text-[10px] font-bold ${isOk === false ? 'bg-rose-500/20 text-rose-300' : 'bg-emerald-500/20 text-emerald-300'}`;
                 }
+                if (btnLabel) btnLabel.textContent = 'GitHub Sync: Aktif';
+            } else {
+                if (pill) {
+                    pill.textContent = statusText || 'Bacaan Awam / Tempatan';
+                    pill.className = 'px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-700 text-slate-300';
+                }
+                if (btnLabel) btnLabel.textContent = 'GitHub Sync & Sandaran';
             }
+        }
 
-            if (tugasRows && tugasRows.length > 0) {
-                const parsedTasks = tugasRows
-                    .filter(r => r[0] && String(r[0]).trim() !== 'ID_Tugas' && /^T\d+/i.test(String(r[0]).trim()))
-                    .map(r => ({
-                        id: String(r[0]).trim().toUpperCase(),
-                        name: String(r[1] || '').trim(),
-                        category: String(r[2] || 'PENTADBIRAN & PENGURUSAN').trim().toUpperCase(),
-                        weight: Number(r[3]) || 5,
-                        qualification: String(r[4] || 'SEMUA').trim().toUpperCase(),
-                        teacherId: String(r[5] || '').trim().toUpperCase(),
-                        status: String(r[7] || 'Disahkan').trim()
-                    }));
-                if (parsedTasks.length > 0) {
-                    appState.tasks = parsedTasks;
-                    updated = true;
-                }
-            } else if (agihanRows && agihanRows.length > 0) {
-                const assignMap = {};
-                agihanRows.forEach(r => {
-                    const gId = String(r[0] || '').trim().toUpperCase();
-                    const tId = String(r[6] || '').trim().toUpperCase();
-                    if (/^G\d+/i.test(gId) && /^T\d+/i.test(tId)) {
-                        assignMap[tId] = gId;
-                    }
-                });
-                if (Object.keys(assignMap).length > 0) {
-                    appState.tasks.forEach(t => {
-                        if (assignMap[t.id] !== undefined) {
-                            t.teacherId = assignMap[t.id];
-                            t.status = 'Disahkan';
-                        }
-                    });
-                    updated = true;
-                }
+        function openBackupModal() {
+            const cfg = getGithubConfig();
+            document.getElementById('ghOwnerInput').value = cfg.owner;
+            document.getElementById('ghRepoInput').value = cfg.repo;
+            document.getElementById('ghPathInput').value = cfg.path;
+            document.getElementById('ghTokenInput').value = cfg.token;
+            updateGithubStatusUI();
+            openModal('backupModal');
+        }
+
+        function saveGithubConfigAndPush() {
+            const cfg = {
+                owner: document.getElementById('ghOwnerInput').value.trim() || 'zainalmohtar-ux',
+                repo: document.getElementById('ghRepoInput').value.trim() || 'e-agih-tugas-jba0010',
+                path: document.getElementById('ghPathInput').value.trim() || 'data.json',
+                token: document.getElementById('ghTokenInput').value.trim()
+            };
+            localStorage.setItem(GH_CFG_KEY, JSON.stringify(cfg));
+            updateGithubStatusUI();
+            if (!cfg.token) {
+                showToast('Konfigurasi repositori disimpan (tanpa token tulis).', 'info');
+                return;
             }
+            pushToGithub(true);
+        }
 
-            if (updated) {
-                localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        function clearGithubToken() {
+            const cfg = getGithubConfig();
+            cfg.token = '';
+            localStorage.setItem(GH_CFG_KEY, JSON.stringify(cfg));
+            document.getElementById('ghTokenInput').value = '';
+            updateGithubStatusUI();
+            showToast('Token GitHub telah diputuskan daripada pelayar ini.', 'info');
+        }
+
+        function scheduleGithubPush() {
+            const cfg = getGithubConfig();
+            if (!cfg.token) return;
+            clearTimeout(ghSyncTimer);
+            ghSyncTimer = setTimeout(() => pushToGithub(false), 1200);
+        }
+
+        async function pushToGithub(notify = false) {
+            const cfg = getGithubConfig();
+            if (!cfg.token) return;
+            const apiUrl = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents/${cfg.path}`;
+            const headers = {
+                'Authorization': `Bearer ${cfg.token}`,
+                'Accept': 'application/vnd.github+json',
+                'Content-Type': 'application/json'
+            };
+
+            try {
+                updateGithubStatusUI('Menyegerak ke GitHub...', true);
+                let sha = null;
+                const getRes = await fetch(apiUrl, { headers, cache: 'no-store' });
+                if (getRes.ok) {
+                    const existing = await getRes.json();
+                    sha = existing.sha;
+                }
+
+                const payload = {
+                    school: 'SK SERI CHANTEK (JBA0010)',
+                    updatedAt: new Date().toISOString(),
                     idealRange: appState.idealRange,
                     categories: appState.categories,
                     teachers: appState.teachers,
                     tasks: appState.tasks
-                }));
-                renderAll();
-                const nowLabel = new Date().toLocaleTimeString('ms-MY');
-                const badge = document.getElementById('lastSyncTimeBadge');
-                if (badge) badge.textContent = `Ditarik: ${nowLabel}`;
-                if (!silent) showToast(`Berjaya menarik data (${appState.teachers.length} guru, ${appState.tasks.length} tugasan) dari Google Sheet!`, 'success');
-                return true;
+                };
+                const jsonStr = JSON.stringify(payload, null, 2);
+                const base64Content = btoa(unescape(encodeURIComponent(jsonStr)));
+
+                const body = {
+                    message: `Kemas kini agihan tugas SK Seri Chantek (${new Date().toLocaleString('ms-MY')})`,
+                    content: base64Content
+                };
+                if (sha) body.sha = sha;
+
+                const putRes = await fetch(apiUrl, {
+                    method: 'PUT',
+                    headers,
+                    body: JSON.stringify(body)
+                });
+
+                if (!putRes.ok) {
+                    const errData = await putRes.json().catch(() => ({}));
+                    throw new Error(errData.message || `HTTP ${putRes.status}`);
+                }
+
+                updateGithubStatusUI('Tersimpan di GitHub ✔', true);
+                if (notify) showToast(`Berjaya disimpan ke GitHub (${cfg.owner}/${cfg.repo}/${cfg.path})!`, 'success');
+            } catch (err) {
+                updateGithubStatusUI('Ralat Sync GitHub', false);
+                if (notify) showToast('Gagal hantar ke GitHub: ' + err.message, 'error');
             }
-            return false;
         }
 
-        async function pullDataFromGoogleSheets(silent = false) {
-            const cfg = getSheetSyncConfig();
-            const inputEl = document.getElementById('googleSheetWebhookInput');
-            const targetUrl = (inputEl && inputEl.value.trim()) ? inputEl.value.trim() : cfg.url;
-
-            // Cuba tarik terus melalui Google Sheet public feed dahulu
-            const gvizOk = await pullViaPublicGviz(silent);
-            if (gvizOk) return;
-
-            if (!targetUrl || !targetUrl.includes('/exec')) {
-                if (!silent) showToast('URL Web App (/exec) tidak sah atau helaian masih kosong.', 'error');
-                return;
-            }
+        async function pullFromGithub(notify = false) {
+            const cfg = getGithubConfig();
+            const rawUrl = `https://raw.githubusercontent.com/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/main/${cfg.path}?t=${Date.now()}`;
             try {
-                const res = await fetch(`${targetUrl}?mode=json`);
-                const data = await res.json();
-                if (data.status === 'success') {
-                    if (Array.isArray(data.teachers) && data.teachers.length > 0) {
-                        appState.teachers = data.teachers;
-                    }
-                    if (Array.isArray(data.tasks) && data.tasks.length > 0) {
-                        appState.tasks = data.tasks;
-                    }
+                const res = await fetch(rawUrl, { cache: 'no-store' });
+                if (!res.ok) {
+                    if (notify) showToast('Fail data.json belum wujud di GitHub. Klik "Simpan Token & Hantar ke GitHub" dahulu.', 'info');
+                    return;
+                }
+                const parsed = await res.json();
+                if (Array.isArray(parsed.teachers) && parsed.teachers.length && Array.isArray(parsed.tasks) && parsed.tasks.length) {
+                    appState.idealRange = parsed.idealRange || { min: 20, max: 30 };
+                    if (Array.isArray(parsed.categories) && parsed.categories.length) appState.categories = parsed.categories;
+                    appState.teachers = parsed.teachers;
+                    appState.tasks = parsed.tasks;
                     localStorage.setItem(STORAGE_KEY, JSON.stringify({
                         idealRange: appState.idealRange,
                         categories: appState.categories,
                         teachers: appState.teachers,
                         tasks: appState.tasks
                     }));
+                    const minInp = document.getElementById('inputMinWeight');
+                    const maxInp = document.getElementById('inputMaxWeight');
+                    if (minInp) minInp.value = appState.idealRange.min;
+                    if (maxInp) maxInp.value = appState.idealRange.max;
                     renderAll();
-                    const nowLabel = new Date().toLocaleTimeString('ms-MY');
-                    const badge = document.getElementById('lastSyncTimeBadge');
-                    if (badge) badge.textContent = `Ditarik: ${nowLabel}`;
-                    if (!silent) showToast(`Berjaya menarik ${appState.tasks.length} tugasan dari Google Sheets!`, 'success');
-                } else {
-                    if (!silent) showToast('Helaian TUGAS masih kosong di Google Sheets. Sila klik Kemas Kini Sekarang dahulu.', 'info');
+                    if (notify) showToast(`Data terkini (${appState.teachers.length} guru, ${appState.tasks.length} tugasan) ditarik dari GitHub!`, 'success');
                 }
             } catch (err) {
-                if (!silent) showToast('Gagal menarik data. Pastikan perkongsian Google Sheet ditetapkan kepada "Anyone with the link" atau Web App sudah di-deploy.', 'error');
+                if (notify) showToast('Tidak dapat mencapai GitHub: ' + err.message, 'error');
             }
-        }
-
-        function confirmResetDefaultData() {
-            document.getElementById('confirmModalTitle').textContent = 'Set Semula Data Rasmi Sekolah';
-            document.getElementById('confirmModalMessage').textContent = 'Semua perubahan tempatan akan dikembalikan kepada 19 guru dan 76 tugasan rasmi SK Seri Chantek. Teruskan?';
-            document.getElementById('confirmModalActionBtn').onclick = () => {
-                closeModal('confirmModal');
-                resetToDefaultState(true);
-            };
-            openModal('confirmModal');
-        }
-
-        // =====================================================================
-        // PENYEGERAKAN GOOGLE SHEETS (APPS SCRIPT API)
-        // =====================================================================
-        function getSheetSyncConfig() {
-            try {
-                const raw = localStorage.getItem(SYNC_CONFIG_KEY);
-                if (raw) {
-                    const parsed = JSON.parse(raw);
-                    return {
-                        url: parsed.url || DEFAULT_GSHEET_URL,
-                        autoSync: parsed.autoSync !== false,
-                        lastSync: parsed.lastSync || ''
-                    };
-                }
-            } catch (e) {}
-            return { url: DEFAULT_GSHEET_URL, autoSync: true, lastSync: '' };
-        }
-
-        function saveSheetSyncConfig(cfg) {
-            localStorage.setItem(SYNC_CONFIG_KEY, JSON.stringify(cfg));
-        }
-
-        function openSheetSyncModal() {
-            const cfg = getSheetSyncConfig();
-            document.getElementById('googleSheetWebhookInput').value = cfg.url;
-            document.getElementById('autoSyncCheckbox').checked = cfg.autoSync;
-            document.getElementById('appsScriptSnippetBox').value = APPS_SCRIPT_TEMPLATE;
-            if (cfg.lastSync) {
-                document.getElementById('lastSyncTimeBadge').textContent = `Terakhir: ${cfg.lastSync}`;
-            }
-            openModal('sheetSyncModal');
-        }
-
-        function clearSheetUrlInput() {
-            document.getElementById('googleSheetWebhookInput').value = '';
-            document.getElementById('googleSheetWebhookInput').focus();
-        }
-
-        function saveAndInitializeNewSheet() {
-            const url = document.getElementById('googleSheetWebhookInput').value.trim();
-            const autoSync = document.getElementById('autoSyncCheckbox').checked;
-            if (!url || !url.includes('/exec')) {
-                showToast('Sila masukkan pautan Web App Google Apps Script yang sah (berakhir dengan /exec).', 'error');
-                return;
-            }
-            saveSheetSyncConfig({ url, autoSync, lastSync: new Date().toLocaleTimeString('ms-MY') });
-            pushDataToGoogleSheets(false);
-        }
-
-        function buildSyncPayload() {
-            const teacherMap = {};
-            appState.teachers.forEach(g => { teacherMap[g.id] = g.name; });
-            return {
-                teachers: appState.teachers,
-                tasks: appState.tasks.map(t => ({
-                    ...t,
-                    teacherName: teacherMap[t.teacherId] || ''
-                }))
-            };
-        }
-
-        function pushDataToGoogleSheets(silent = false) {
-            const cfg = getSheetSyncConfig();
-            const inputEl = document.getElementById('googleSheetWebhookInput');
-            const targetUrl = (inputEl && inputEl.value.trim()) ? inputEl.value.trim() : cfg.url;
-
-            if (!targetUrl || !targetUrl.includes('/exec')) {
-                if (!silent) showToast('URL Web App (/exec) tidak sah.', 'error');
-                return;
-            }
-
-            const payloadStr = JSON.stringify(buildSyncPayload());
-            try {
-                const form = document.getElementById('gsheetHiddenForm');
-                const payloadInput = document.getElementById('gsheetHiddenPayload');
-                if (form && payloadInput) {
-                    form.action = targetUrl;
-                    payloadInput.value = payloadStr;
-                    form.submit();
-                }
-                fetch(targetUrl, {
-                    method: 'POST',
-                    mode: 'no-cors',
-                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-                    body: payloadStr
-                }).catch(() => {});
-
-                const nowLabel = new Date().toLocaleTimeString('ms-MY');
-                saveSheetSyncConfig({ url: targetUrl, autoSync: cfg.autoSync, lastSync: nowLabel });
-                const badge = document.getElementById('lastSyncTimeBadge');
-                if (badge) badge.textContent = `Dihantar: ${nowLabel}`;
-                if (!silent) showToast('Data berjaya dihantar ke Google Sheets!', 'success');
-            } catch (err) {
-                if (!silent) showToast('Gagal menghantar data: ' + err.message, 'error');
-            }
-        }
-
-        function openDirectSyncPopup() {
-            const cfg = getSheetSyncConfig();
-            const inputEl = document.getElementById('googleSheetWebhookInput');
-            const targetUrl = (inputEl && inputEl.value.trim()) ? inputEl.value.trim() : cfg.url;
-            if (!targetUrl || !targetUrl.includes('/exec')) {
-                showToast('Sila pastikan URL berakhir dengan /exec.', 'error');
-                return;
-            }
-            const form = document.createElement('form');
-            form.method = 'POST';
-            form.action = targetUrl;
-            form.target = '_blank';
-            const input = document.createElement('input');
-            input.type = 'hidden';
-            input.name = 'payload';
-            input.value = JSON.stringify(buildSyncPayload());
-            form.appendChild(input);
-            document.body.appendChild(form);
-            form.submit();
-            form.remove();
-            showToast('Tab pengesahan Google Sheets dibuka.', 'info');
-        }
-
-        async function testSheetConnection() {
-            const inputEl = document.getElementById('googleSheetWebhookInput');
-            const targetUrl = (inputEl && inputEl.value.trim()) ? inputEl.value.trim() : getSheetSyncConfig().url;
-            if (!targetUrl || !targetUrl.includes('/exec')) {
-                showToast('URL mesti berakhir dengan /exec.', 'error');
-                return;
-            }
-            try {
-                const res = await fetch(`${targetUrl}?mode=json`);
-                const data = await res.json();
-                showToast(`Sambungan berjaya ke fail: ${data.sheetName || 'Google Sheet'}`, 'success');
-            } catch (err) {
-                showToast('Sambungan disekat oleh pelayar atau perlu diluluskan di Apps Script.', 'error');
-            }
-        }
-
-        function copyAppsScriptCode() {
-            const box = document.getElementById('appsScriptSnippetBox');
-            if (!box) return;
-            box.value = APPS_SCRIPT_TEMPLATE;
-            box.select();
-            box.setSelectionRange(0, 99999);
-            try {
-                document.execCommand('copy');
-                showToast('Kod Google Apps Script berjaya disalin!', 'success');
-            } catch (err) {
-                showToast('Sila tekan Ctrl+C untuk menyalin kod.', 'info');
-            }
-        }
-
-        // =====================================================================
-        // PENGURUSAN STATE, MODAL & NOTIFIKASI TOAST
-        // =====================================================================
-        function loadState() {
-            try {
-                const raw = localStorage.getItem(STORAGE_KEY);
-                if (raw) {
-                    const parsed = JSON.parse(raw);
-                    appState.idealRange = parsed.idealRange || { min: 20, max: 30 };
-                    appState.categories = Array.isArray(parsed.categories) && parsed.categories.length ? parsed.categories : JSON.parse(JSON.stringify(DEFAULT_DATA.categories));
-                    appState.teachers = Array.isArray(parsed.teachers) && parsed.teachers.length ? parsed.teachers : JSON.parse(JSON.stringify(DEFAULT_DATA.teachers));
-                    appState.tasks = Array.isArray(parsed.tasks) && parsed.tasks.length ? parsed.tasks : JSON.parse(JSON.stringify(DEFAULT_DATA.tasks));
-                } else {
-                    resetToDefaultState(false);
-                }
-            } catch (e) {
-                resetToDefaultState(false);
-            }
-            const minInp = document.getElementById('inputMinWeight');
-            const maxInp = document.getElementById('inputMaxWeight');
-            if (minInp) minInp.value = appState.idealRange.min;
-            if (maxInp) maxInp.value = appState.idealRange.max;
-            renderAll();
-        }
-
-        function saveState(skipSync = false) {
-            localStorage.setItem(STORAGE_KEY, JSON.stringify({
-                idealRange: appState.idealRange,
-                categories: appState.categories,
-                teachers: appState.teachers,
-                tasks: appState.tasks
-            }));
-            renderAll();
-            if (!skipSync) {
-                const cfg = getSheetSyncConfig();
-                if (cfg.autoSync && cfg.url && cfg.url.includes('/exec')) {
-                    pushDataToGoogleSheets(true);
-                }
-            }
-        }
-
-        function resetToDefaultState(notify = true) {
-            appState.idealRange = JSON.parse(JSON.stringify(DEFAULT_DATA.idealRange));
-            appState.categories = JSON.parse(JSON.stringify(DEFAULT_DATA.categories));
-            appState.teachers = JSON.parse(JSON.stringify(DEFAULT_DATA.teachers));
-            appState.tasks = JSON.parse(JSON.stringify(DEFAULT_DATA.tasks));
-            const minInp = document.getElementById('inputMinWeight');
-            const maxInp = document.getElementById('inputMaxWeight');
-            if (minInp) minInp.value = appState.idealRange.min;
-            if (maxInp) maxInp.value = appState.idealRange.max;
-            saveState(true);
-            if (notify) showToast('Data telah diset semula kepada rekod rasmi SK Seri Chantek.', 'info');
         }
 
         function openModal(id) {
@@ -1567,59 +1004,153 @@ function doGet(e) {
             if (el) el.classList.add('hidden');
         }
 
-        function showToast(message, type = 'success') {
+        function showToast(message, type = 'info') {
             const container = document.getElementById('toastContainer');
             if (!container) return;
             const colors = {
                 success: 'bg-emerald-600 text-white border-emerald-500',
                 error: 'bg-rose-600 text-white border-rose-500',
-                info: 'bg-slate-800 text-white border-slate-700'
-            };
-            const icons = {
-                success: 'check-circle',
-                error: 'alert-circle',
-                info: 'info'
+                info: 'bg-slate-900 text-white border-slate-700'
             };
             const toast = document.createElement('div');
-            toast.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl shadow-lg border text-xs font-semibold transition-all duration-300 ${colors[type] || colors.info}`;
-            toast.innerHTML = `<i data-lucide="${icons[type] || 'info'}" class="w-4 h-4 shrink-0"></i><span class="flex-1">${message}</span>`;
+            toast.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg border text-xs font-semibold transition-all duration-300 ${colors[type] || colors.info}`;
+            toast.textContent = message;
             container.appendChild(toast);
-            if (window.lucide) lucide.createIcons();
             setTimeout(() => {
                 toast.style.opacity = '0';
-                toast.style.transform = 'translateY(8px)';
                 setTimeout(() => toast.remove(), 300);
-            }, 3500);
+            }, 3200);
         }
 
-        // =====================================================================
-        // MOD PENTADBIR & KAWALAN AKSES (KATA LALUAN: jba0010)
-        // =====================================================================
+        function loadState() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    appState.idealRange = parsed.idealRange || { min: 20, max: 30 };
+                    appState.categories = Array.isArray(parsed.categories) && parsed.categories.length
+                        ? parsed.categories
+                        : JSON.parse(JSON.stringify(DEFAULT_DATA.categories));
+                    appState.teachers = Array.isArray(parsed.teachers) && parsed.teachers.length
+                        ? parsed.teachers
+                        : JSON.parse(JSON.stringify(DEFAULT_DATA.teachers));
+                    appState.tasks = Array.isArray(parsed.tasks) && parsed.tasks.length
+                        ? parsed.tasks
+                        : JSON.parse(JSON.stringify(DEFAULT_DATA.tasks));
+                } else {
+                    appState.idealRange = { ...DEFAULT_DATA.idealRange };
+                    appState.categories = JSON.parse(JSON.stringify(DEFAULT_DATA.categories));
+                    appState.teachers = JSON.parse(JSON.stringify(DEFAULT_DATA.teachers));
+                    appState.tasks = JSON.parse(JSON.stringify(DEFAULT_DATA.tasks));
+                }
+            } catch (err) {
+                appState.idealRange = { ...DEFAULT_DATA.idealRange };
+                appState.categories = JSON.parse(JSON.stringify(DEFAULT_DATA.categories));
+                appState.teachers = JSON.parse(JSON.stringify(DEFAULT_DATA.teachers));
+                appState.tasks = JSON.parse(JSON.stringify(DEFAULT_DATA.tasks));
+            }
+            const minInp = document.getElementById('inputMinWeight');
+            const maxInp = document.getElementById('inputMaxWeight');
+            if (minInp) minInp.value = appState.idealRange.min;
+            if (maxInp) maxInp.value = appState.idealRange.max;
+            renderAll();
+        }
+
+        function saveState() {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify({
+                idealRange: appState.idealRange,
+                categories: appState.categories,
+                teachers: appState.teachers,
+                tasks: appState.tasks
+            }));
+            renderAll();
+            scheduleGithubPush();
+        }
+
+        function exportBackupJson() {
+            const payload = {
+                school: 'SK SERI CHANTEK (JBA0010)',
+                exportedAt: new Date().toISOString(),
+                idealRange: appState.idealRange,
+                categories: appState.categories,
+                teachers: appState.teachers,
+                tasks: appState.tasks
+            };
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `e-agih-tugas-jba0010-${new Date().toISOString().slice(0, 10)}.json`;
+            a.click();
+            URL.revokeObjectURL(url);
+            showToast('Fail sandaran JSON berjaya dimuat turun.', 'success');
+        }
+
+        function importBackupJson(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                try {
+                    const parsed = JSON.parse(ev.target.result);
+                    if (!Array.isArray(parsed.teachers) || !Array.isArray(parsed.tasks)) {
+                        throw new Error('Format fail sandaran tidak sah.');
+                    }
+                    appState.idealRange = parsed.idealRange || { min: 20, max: 30 };
+                    if (Array.isArray(parsed.categories) && parsed.categories.length) appState.categories = parsed.categories;
+                    appState.teachers = parsed.teachers;
+                    appState.tasks = parsed.tasks;
+                    saveState();
+                    closeModal('backupModal');
+                    showToast('Data sandaran berjaya dipulihkan!', 'success');
+                } catch (err) {
+                    showToast('Gagal memulihkan fail: ' + err.message, 'error');
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function confirmResetDefaultData() {
+            document.getElementById('confirmModalTitle').textContent = 'Set Semula Data Asal';
+            document.getElementById('confirmModalMessage').textContent = 'Semua perubahan tempatan akan dipadam dan dipulihkan kepada data asal 19 guru dan 76 tugasan. Teruskan?';
+            document.getElementById('confirmModalActionBtn').onclick = () => {
+                appState.idealRange = { ...DEFAULT_DATA.idealRange };
+                appState.categories = JSON.parse(JSON.stringify(DEFAULT_DATA.categories));
+                appState.teachers = JSON.parse(JSON.stringify(DEFAULT_DATA.teachers));
+                appState.tasks = JSON.parse(JSON.stringify(DEFAULT_DATA.tasks));
+                closeModal('confirmModal');
+                closeModal('backupModal');
+                saveState();
+                showToast('Data telah diset semula kepada konfigurasi asal.', 'info');
+            };
+            openModal('confirmModal');
+        }
+
         function toggleAdminHeaderButton() {
             if (appState.isAdmin) {
                 appState.isAdmin = false;
                 applyAdminUIState();
                 renderAll();
-                showToast('Mod Paparan diaktifkan.', 'info');
+                showToast('Anda telah keluar daripada Mod Pentadbir.', 'info');
             } else {
-                document.getElementById('adminPinInput').value = '';
-                document.getElementById('pinErrorMsg').classList.add('hidden');
+                const pinInp = document.getElementById('adminPinInput');
+                if (pinInp) pinInp.value = '';
                 openModal('pinModal');
-                setTimeout(() => document.getElementById('adminPinInput').focus(), 100);
+                setTimeout(() => pinInp?.focus(), 100);
             }
         }
 
         function verifyAdminPin(e) {
             e.preventDefault();
             const val = document.getElementById('adminPinInput').value.trim().toLowerCase();
-            if (val === ADMIN_PIN.toLowerCase()) {
+            if (val === ADMIN_PIN) {
                 appState.isAdmin = true;
                 closeModal('pinModal');
                 applyAdminUIState();
                 renderAll();
-                showToast('Mod Pentadbir diaktifkan!', 'success');
+                showToast('Mod Pentadbir berjaya diaktifkan!', 'success');
             } else {
-                document.getElementById('pinErrorMsg').classList.remove('hidden');
+                showToast('Kata laluan pentadbir tidak sah!', 'error');
             }
         }
 
@@ -1750,7 +1281,7 @@ function doGet(e) {
             if (navTask) navTask.textContent = taskCount;
             if (navTeacher) navTeacher.textContent = tCount;
             if (storageInd) {
-                storageInd.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Simpanan Aktif: ${tCount} Guru &bull; ${taskCount} Tugasan`;
+                storageInd.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Simpanan Auto: ${tCount} Guru &bull; ${taskCount} Tugasan`;
             }
 
             populateSelectOptions();
@@ -2587,7 +2118,6 @@ function doGet(e) {
             const isEdit = !!taskId;
             document.getElementById('taskModalTitle').textContent = isEdit ? 'Edit Tugasan & Pemberatan' : 'Tambah Tugasan Baharu';
 
-            // Isi pilihan kategori & guru terus ke dalam modal tanpa mengganggu penapis jadual semasa
             const catModal = document.getElementById('taskCategoryInput');
             if (catModal) {
                 catModal.innerHTML = appState.categories.map(c => `<option value="${c.name}">${c.id} - ${c.name}</option>`).join('');
@@ -2690,8 +2220,9 @@ function doGet(e) {
                 dateEl.innerHTML = `<i data-lucide="calendar" class="w-3.5 h-3.5 text-slate-400"></i> ${now.toLocaleDateString('ms-MY', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}`;
             }
             loadState();
+            updateGithubStatusUI();
+            pullFromGithub(false);
             applyAdminUIState();
-            pullDataFromGoogleSheets(true);
         });
     </script>
 </body>
