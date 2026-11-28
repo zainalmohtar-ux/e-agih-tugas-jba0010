@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-28T09:57:39.426Z",
+  "updatedAt": "2026-11-28T13:28:46.405Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -229,7 +229,8 @@
       "weight": 8,
       "qualification": "MATEMATIK",
       "teacherId": "G011",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mempengerusikan mesyuarat panitia, merancang pelan strategik peningkatan prestasi Matematik, menyelaraskan RPT/DSKP serta mengurus peruntukan PCG panitia."
     },
     {
       "id": "T002",
@@ -238,7 +239,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G012",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus surat-menyurat rasmi pentadbiran, menyediakan minit mesyuarat pengurusan & guru, serta menyelaras takwim dan dokumentasi induk sekolah."
     },
     {
       "id": "T003",
@@ -247,7 +249,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G004",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras mesyuarat Jawatankuasa Pengurusan Kewangan dan Akaun (JPKA) serta Pengurusan Aset Alih Kerajaan (JKPAK) secara berkala setiap suku tahun."
     },
     {
       "id": "T004",
@@ -256,7 +259,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G018",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menjalankan semakan dan pengauditan dalaman ke atas penyata kewangan sekolah, buku tunai, resit rasmi dan tatacara perolehan mengikut pekeliling kewangan."
     },
     {
       "id": "T005",
@@ -265,7 +269,8 @@
       "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G011",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mendaftar semua penerimaan harta modal dan aset alih bernilai rendah (KEW.PA), mengemas kini daftar lokasi aset serta mengurus pelupusan dan kehilangan aset."
     },
     {
       "id": "T006",
@@ -274,7 +279,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G019",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Melaksanakan pemeriksaan fizikal tahunan ke atas semua aset alih dan inventori sekolah serta menyediakan laporan pemeriksaan rasmi untuk dihantar ke PPD/JPN."
     },
     {
       "id": "T007",
@@ -283,7 +289,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G013",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras Jawatankuasa Pengurusan Maklumat Sekolah (JPMS), memastikan kesahihan data operasi sekolah serta mengesahkan pelaporan data peringkat sekolah."
     },
     {
       "id": "T008",
@@ -292,7 +299,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G003",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras kurikulum Reka Bentuk dan Teknologi, mengurus bengkel RBT, keselamatan peralatan pertukangan serta keperluan bahan amali murid."
     },
     {
       "id": "T009",
@@ -301,7 +309,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G014",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras penerapan nilai teras pendidikan sivik dalam mata pelajaran teras dan perhimpunan rasmi sekolah sepanjang tahun."
     },
     {
       "id": "T010",
@@ -310,7 +319,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G005",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengemas kini data asas sekolah dalam sistem EMIS Online, menyelaras penilaian kendiri Standard Kualiti Pendidikan (SK@S) dan penarafan pembestarian SSQS."
     },
     {
       "id": "T011",
@@ -319,7 +329,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G010",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Merekod dan memantau pencapaian hari berkursus (CPD) serta latihan dalam perkhidmatan semua guru dan AKP dalam sistem SPLKPM."
     },
     {
       "id": "T012",
@@ -328,7 +339,8 @@
       "weight": 9,
       "qualification": "SEMUA",
       "teacherId": "G016",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus mesyuarat Jawatankuasa Kurikulum Sekolah, menyediakan minit mesyuarat, menyelaras jadual waktu induk dan pelaporan akademik sekolah."
     },
     {
       "id": "T013",
@@ -337,7 +349,8 @@
       "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G001",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyediakan analisis data pencapaian murid dan menyelaras sesi Dialog Prestasi Kurikulum bersama pentadbir serta ketua panitia."
     },
     {
       "id": "T014",
@@ -346,7 +359,8 @@
       "weight": 7,
       "qualification": "SEMUA",
       "teacherId": "G008",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyediakan jadual pencerapan PdPc guru (SK@S Standard 4) dan jadual semakan buku latihan murid serta mengumpul rumusan pelaporan."
     },
     {
       "id": "T015",
@@ -355,7 +369,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G001",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras program kerjasama pembangunan bola sepak akar umbi JDT FC peringkat sekolah termasuk pemilihan pemain dan jadual latihan."
     },
     {
       "id": "T016",
@@ -364,7 +379,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G006",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras pelaksanaan ujian kecergasan fizikal SEGAK dan BMI bagi murid Tahap 2 sebanyak dua kali setahun serta merekod data dalam sistem PAJSK."
     },
     {
       "id": "T017",
@@ -373,7 +389,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G015",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengenal pasti murid layak Rancangan Makanan Tambahan dan Program Susu Sekolah, memantau kualiti penyediaan makanan serta rekod kehadiran penerima."
     },
     {
       "id": "T018",
@@ -382,7 +399,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G009",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Memimpin perancangan PdPc Bahasa Arab, menyelaras aktiviti pengukuhan kosa kata serta mengurus bahan bantu mengajar dan peruntukan panitia."
     },
     {
       "id": "T019",
@@ -391,7 +409,8 @@
       "weight": 9,
       "qualification": "SEMUA",
       "teacherId": "G007",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras Pentaksiran Bilik Darjah (PBD) dan Ujian Akhir Sesi Akademik (UASA), mengurus jadual peperiksaan serta pengisian pelaporan dalam sistem IDME."
     },
     {
       "id": "T020",
@@ -400,7 +419,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G014",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras pelaksanaan Inventori Kecerdasan Pelbagai (IKeP) bagi murid Tahun 6 serta menganalisis profil kecenderungan murid."
     },
     {
       "id": "T021",
@@ -409,7 +429,8 @@
       "weight": 8,
       "qualification": "BAHASA MELAYU",
       "teacherId": "G013",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mempengerusikan panitia Bahasa Melayu, merancang program intervensi literasi dan pemulihan bahasa serta mengurus perolehan bahan panitia."
     },
     {
       "id": "T022",
@@ -418,7 +439,8 @@
       "weight": 8,
       "qualification": "BAHASA INGGERIS",
       "teacherId": "G015",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Memimpin pelaksanaan program HIP (Highly Immersive Programme), menyelaras penjajaran CEFR serta merancang aktiviti penguasaan Bahasa Inggeris."
     },
     {
       "id": "T023",
@@ -427,7 +449,8 @@
       "weight": 8,
       "qualification": "PENDIDIKAN ISLAM",
       "teacherId": "G017",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras kurikulum Pendidikan Islam, pelaksanaan Kem Bestari Solat, Kem Cemerlang Jawi serta program penghayatan syiar Islam sekolah."
     },
     {
       "id": "T024",
@@ -436,7 +459,8 @@
       "weight": 8,
       "qualification": "SEJARAH",
       "teacherId": "G016",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Merancang pelaksanaan kurikulum Sejarah Tahap 2, menyelaras Kajian Kes Sejarah murid serta aktiviti patriotisme dan Bulan Kebangsaan."
     },
     {
       "id": "T025",
@@ -445,7 +469,8 @@
       "weight": 8,
       "qualification": "PENDIDIKAN JASMANI",
       "teacherId": "G006",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras RPT Pendidikan Jasmani dan Kesihatan, mengurus stor sukan serta memastikan keselamatan peralatan pendidikan jasmani."
     },
     {
       "id": "T026",
@@ -454,7 +479,8 @@
       "weight": 8,
       "qualification": "SENI VISUAL",
       "teacherId": "G014",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras aktiviti Pendidikan Seni Visual, mengurus keperluan bahan seni murid serta pameran hasil karya kreatif peringkat sekolah."
     },
     {
       "id": "T027",
@@ -463,7 +489,8 @@
       "weight": 9,
       "qualification": "SEMUA",
       "teacherId": "G009",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus mesyuarat Jawatankuasa Hal Ehwal Murid, menyediakan minit mesyuarat, menyelaras takwim HEM dan laporan kebajikan serta sahsiah murid."
     },
     {
       "id": "T028",
@@ -472,7 +499,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G005",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus pendaftaran murid baharu Tahun 1, pertukaran masuk/keluar murid, serta memastikan data induk dan kehadiran murid dalam APDM/MOEIS dikemas kini."
     },
     {
       "id": "T029",
@@ -481,7 +509,8 @@
       "weight": 7,
       "qualification": "SEMUA",
       "teacherId": "G017",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Merancang dan melaksanakan sesi bimbingan individu/kelompok, program motivasi sahsiah serta intervensi kehadiran murid."
     },
     {
       "id": "T030",
@@ -490,7 +519,8 @@
       "weight": 7,
       "qualification": "SEMUA",
       "teacherId": "G010",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus penerimaan, agihan, pemulangan dan pelupusan buku teks Skim Pinjaman Buku Teks (SPBT) serta mengurus bilik operasi BOSS."
     },
     {
       "id": "T031",
@@ -499,7 +529,8 @@
       "weight": 7,
       "qualification": "SEMUA",
       "teacherId": "G007",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Memantau kebersihan, kualiti makanan, pematuhan harga dan perjanjian pengusaha kantin sekolah melalui laporan kendiri harian."
     },
     {
       "id": "T032",
@@ -508,7 +539,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G013",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus permohonan, pengesahan dan agihan bantuan Kumpulan Wang Amanah Pelajar Miskin (KWAMP), BAP serta bantuan kebajikan murid."
     },
     {
       "id": "T033",
@@ -517,7 +549,8 @@
       "weight": 9,
       "qualification": "SEMUA",
       "teacherId": "G011",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus pelantikan dan tugas Badan Pengawas Sekolah, memantau pematuhan peraturan sekolah serta merekod amalan baik dan salah laku dalam sistem SSDM."
     },
     {
       "id": "T034",
@@ -526,7 +559,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G018",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras lawatan pasukan kesihatan dan pergigian sekolah, mengurus bilik rawatan/kesihatan serta rekod kesihatan murid."
     },
     {
       "id": "T035",
@@ -535,7 +569,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G002",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras program 3K (Kebersihan, Kesihatan & Keselamatan), pertandingan keceriaan kelas serta memantau kebersihan persekitaran dan tandas sekolah."
     },
     {
       "id": "T036",
@@ -544,7 +579,8 @@
       "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G002",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus pelan laluan kecemasan, latihan kebakaran (fire drill), pemeriksaan alat pemadam api serta keselamatan trafik murid."
     },
     {
       "id": "T037",
@@ -553,7 +589,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G016",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Merancang dan melaksanakan program Pendidikan Pencegahan Dadah (PPDa), sudut info anti-rokok/vape serta minggu kesedaran PPDa."
     },
     {
       "id": "T038",
@@ -562,7 +599,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G009",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras aktiviti amalan Guru Penyayang seperti menyambut kehadiran murid di pintu pagar, sambutan hari lahir dan program mentor-mentee."
     },
     {
       "id": "T039",
@@ -571,7 +609,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G008",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras penglibatan ibu bapa, komuniti dan pihak swasta (PIBK) dalam program sekolah serta merekod data kehadiran ibu bapa."
     },
     {
       "id": "T040",
@@ -580,7 +619,8 @@
       "weight": 9,
       "qualification": "SEMUA",
       "teacherId": "G001",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus mesyuarat induk Kokurikulum, menyelaras jadual perjumpaan mingguan semua unit serta pelaporan aktiviti kokurikulum peringkat sekolah."
     },
     {
       "id": "T041",
@@ -589,7 +629,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G003",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Merancang dan mengurus Kejohanan Olahraga Tahunan sekolah, merentas desa, jadual latihan rumah sukan serta penyelenggaraan padang."
     },
     {
       "id": "T042",
@@ -598,7 +639,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G019",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras pengisian markah penglibatan, penyertaan dan prestasi kokurikulum serta SEGAK murid Tahap 2 dalam portal PAJSK."
     },
     {
       "id": "T043",
@@ -607,7 +649,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G005",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras perancangan tahunan, perkhemahan perdana dan pemantauan aktiviti mingguan bagi semua pasukan Badan Beruniform."
     },
     {
       "id": "T044",
@@ -616,7 +659,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G008",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras aktiviti mingguan dan pertandingan ko-akademik bagi semua Kelab dan Persatuan peringkat sekolah."
     },
     {
       "id": "T045",
@@ -625,7 +669,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G003",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras latihan dan aktiviti mingguan Kelab Sukan dan Permainan (1Murid 1Sukan) serta pemilihan bakat sukan sekolah."
     },
     {
       "id": "T046",
@@ -634,7 +679,8 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G010",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras pembahagian ahli rumah sukan murid dan guru penasihat serta jadual latihan rumah sukan."
     },
     {
       "id": "T047",
@@ -643,7 +689,8 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G003",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Melatih dan membimbing pasukan elit sekolah bagi menyertai kejohanan sukan dan permainan peringkat MSSD/MSSJ."
     },
     {
       "id": "T048",
@@ -652,7 +699,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G009",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 1 Cerdik."
     },
     {
       "id": "T049",
@@ -661,7 +709,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G019",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 1 Bijak."
     },
     {
       "id": "T050",
@@ -670,7 +719,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G006",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 2 Cerdik."
     },
     {
       "id": "T051",
@@ -679,7 +729,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G005",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 2 Bijak."
     },
     {
       "id": "T052",
@@ -688,7 +739,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G018",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 3 Cerdik."
     },
     {
       "id": "T053",
@@ -697,7 +749,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G014",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 4 Cerdik."
     },
     {
       "id": "T054",
@@ -706,7 +759,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G001",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 4 Bijak."
     },
     {
       "id": "T055",
@@ -715,7 +769,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G011",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 5 Cerdik."
     },
     {
       "id": "T056",
@@ -724,7 +779,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G016",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, kutipan maklumat bantuan, keceriaan bilik darjah dan pelaporan prestasi murid Kelas 5 Bijak."
     },
     {
       "id": "T057",
@@ -733,7 +789,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G015",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus kehadiran harian APDM, rekod profil murid, sijil tamat sekolah rendah, keceriaan kelas dan pelaporan prestasi murid Kelas 6 Cerdik."
     },
     {
       "id": "T058",
@@ -742,7 +799,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G010",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 1 Cerdik mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
     {
       "id": "T059",
@@ -751,7 +809,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G010",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 1 Bijak mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
     {
       "id": "T060",
@@ -760,7 +819,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G002",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 2 Cerdik mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
     {
       "id": "T061",
@@ -769,7 +829,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G012",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 2 Bijak mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
     {
       "id": "T062",
@@ -778,7 +839,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G004",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 3 Cerdik mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
     {
       "id": "T063",
@@ -787,7 +849,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G012",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 4 Cerdik mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
     {
       "id": "T064",
@@ -796,7 +859,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G002",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 4 Bijak mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
     {
       "id": "T065",
@@ -805,7 +869,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G003",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 5 Cerdik mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
     {
       "id": "T066",
@@ -814,7 +879,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G007",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 5 Cerdik dalam pengurusan kebajikan, dokumen pentaksiran dan keceriaan kelas secara bersama."
     },
     {
       "id": "T067",
@@ -823,7 +889,8 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G017",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Membantu Guru Kelas 6 Cerdik mengurus kehadiran murid, dokumen kelulusan Tahun 6 serta memangku tugas semasa ketiadaan guru kelas."
     },
     {
       "id": "T068",
@@ -832,7 +899,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G012",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Memimpin perancangan PdPc Sains, mengurus bilik sains, keselamatan radas eksperimen serta program STEM peringkat sekolah."
     },
     {
       "id": "T069",
@@ -841,7 +909,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G017",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras urusan pembekalan buku tulis, alat tulis dan keperluan persekolahan murid bersama pengusaha kedai buku sekolah."
     },
     {
       "id": "T070",
@@ -850,7 +919,8 @@
       "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G015",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras kebajikan guru, keceriaan dan kebersihan bilik guru, serta aktiviti sosial Kelab Guru dan Kakitangan (KGKT)."
     },
     {
       "id": "T071",
@@ -859,7 +929,8 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G015",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras permohonan kebenaran lawatan sambil belajar murid mengikut garis panduan KPM, pengangkutan serta surat kebenaran waris."
     },
     {
       "id": "T072",
@@ -868,7 +939,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G013",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus operasi Pusat Sumber Sekolah (PSS), pengkatalogan bahan bacaan, jadual penggunaan PSS dan pengawas pusat sumber."
     },
     {
       "id": "T073",
@@ -877,7 +949,8 @@
       "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G007",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras program galakan membaca Nadi Ilmu Amalan Membaca (NILAM), merekod bacaan murid dalam sistem IQ-NILAM dan anugerah tokoh pembaca."
     },
     {
       "id": "T074",
@@ -886,7 +959,8 @@
       "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G005",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Mengurus penerbitan kandungan video pendidikan, liputan berita aktiviti sekolah dan pembangunan bakat kru penyiaran TVPSS sekolah."
     },
     {
       "id": "T075",
@@ -895,7 +969,8 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G019",
-      "status": "Disahkan"
+      "status": "Disahkan",
+      "description": "Menyelaras pengurusan makmal komputer, penyelenggaraan peralatan ICT sekolah, rangkaian internet serta sokongan teknikal DELIMa."
     },
     {
       "id": "T076",
@@ -904,6 +979,17 @@
       "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G006",
+      "status": "Disahkan",
+      "description": "Mengurus jadual penggunaan bilik Smart Centre / bilik tayangan digital serta memastikan peralatan audio visual berfungsi dengan baik."
+    },
+    {
+      "id": "T077",
+      "name": "Guru Pra Sekolah",
+      "description": "Merancang dan melaksanakan PdP, menyediakan bahan bantu mengajar, mengurus murid, memastikan keselamatan dan kebajikan, menilai perkembangan murid, menjaga kebersihan kelas serta mengurus rekod dan dokumentasi. Guru juga berperanan membentuk sahsiah, disiplin dan nilai murni serta menjalinkan hubungan baik dengan ibu bapa.",
+      "category": "Pengurusan Kelas",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G008",
       "status": "Disahkan"
     }
   ]
