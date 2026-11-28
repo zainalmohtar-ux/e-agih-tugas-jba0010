@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-28T09:56:19.552Z",
+  "updatedAt": "2026-11-28T09:57:39.426Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -541,7 +541,7 @@
       "id": "T036",
       "name": "Penyelaras Keselamatan Sekolah",
       "category": "Keceriaan dan Keselamatan",
-      "weight": 3,
+      "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G002",
       "status": "Disahkan"
