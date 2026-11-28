@@ -2446,14 +2446,18 @@ function doGet(e) {
             listEl.innerHTML = m.tasks.length > 0
                 ? m.tasks.map(t => `
                     <div class="p-3 rounded-xl border border-slate-200 bg-white flex items-center justify-between gap-2">
-                        <div>
+                        <div class="min-w-0 flex-1">
                             <div class="text-xs font-bold text-slate-900"><span class="font-mono text-brand-600 mr-1">${t.id}</span>${t.name}</div>
                             <div class="text-[11px] text-slate-500">${t.category}</div>
                         </div>
-                        <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-slate-100 text-slate-800 shrink-0">${t.weight}m</span>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-slate-100 text-slate-800">${t.weight}m</span>
+                            ${appState.isAdmin ? `<button onclick="closeModal('viewTeacherModal'); openTaskModal('${t.id}')" class="p-1.5 text-brand-600 hover:bg-brand-50 rounded-lg transition" title="Edit Tugasan"><i data-lucide="edit-3" class="w-3.5 h-3.5"></i></button>` : ''}
+                        </div>
                     </div>
                 `).join('')
                 : '<p class="text-xs text-slate-500 italic py-4 text-center">Tiada tugasan diagihkan kepada guru ini.</p>';
+            if (window.lucide) lucide.createIcons();
 
             document.getElementById('btnPrintLetterFromView').onclick = () => {
                 closeModal('viewTeacherModal');
@@ -2582,23 +2586,43 @@ function doGet(e) {
         function openTaskModal(taskId = null) {
             const isEdit = !!taskId;
             document.getElementById('taskModalTitle').textContent = isEdit ? 'Edit Tugasan & Pemberatan' : 'Tambah Tugasan Baharu';
-            populateSelectOptions();
+
+            // Isi pilihan kategori & guru terus ke dalam modal tanpa mengganggu penapis jadual semasa
+            const catModal = document.getElementById('taskCategoryInput');
+            if (catModal) {
+                catModal.innerHTML = appState.categories.map(c => `<option value="${c.name}">${c.id} - ${c.name}</option>`).join('');
+            }
+            const teacherModal = document.getElementById('taskTeacherInput');
+            if (teacherModal) {
+                teacherModal.innerHTML = '<option value="">-- Belum Diagihkan --</option>' +
+                    appState.teachers.map(g => {
+                        const m = getTeacherMetrics(g);
+                        return `<option value="${g.id}">${g.id} - ${g.name} (${m.totalPoints}/${m.maxLoad}m)</option>`;
+                    }).join('');
+            }
 
             if (isEdit) {
                 const t = appState.tasks.find(item => item.id === taskId);
+                if (!t) return;
                 document.getElementById('taskOriginalIdInput').value = t.id;
                 document.getElementById('taskIdInput').value = t.id;
                 document.getElementById('taskStatusInput').value = t.status || 'Disahkan';
                 document.getElementById('taskNameInput').value = t.name;
+                if (catModal && !appState.categories.some(c => c.name === t.category)) {
+                    catModal.innerHTML += `<option value="${t.category}">${t.category}</option>`;
+                }
                 document.getElementById('taskCategoryInput').value = t.category;
                 document.getElementById('taskQualificationInput').value = t.qualification || '';
                 document.getElementById('taskTeacherInput').value = t.teacherId || '';
                 document.getElementById('taskWeightInput').value = t.weight || 5;
                 document.getElementById('weightValueDisplay').textContent = (t.weight || 5) + ' Mata';
             } else {
-                const nextNum = appState.tasks.length + 1;
+                const maxNum = appState.tasks.reduce((max, item) => {
+                    const n = parseInt(String(item.id).replace(/\D/g, ''), 10);
+                    return (!isNaN(n) && n > max) ? n : max;
+                }, 0);
                 document.getElementById('taskOriginalIdInput').value = '';
-                document.getElementById('taskIdInput').value = 'T' + String(nextNum).padStart(3, '0');
+                document.getElementById('taskIdInput').value = 'T' + String(maxNum + 1).padStart(3, '0');
                 document.getElementById('taskStatusInput').value = 'Disahkan';
                 document.getElementById('taskNameInput').value = '';
                 document.getElementById('taskQualificationInput').value = 'SEMUA';
@@ -2621,6 +2645,10 @@ function doGet(e) {
             const weight = parseInt(document.getElementById('taskWeightInput').value, 10) || 5;
 
             if (origId) {
+                if (origId !== id && appState.tasks.some(t => t.id === id)) {
+                    showToast(`ID Tugasan ${id} sudah digunakan oleh tugasan lain!`, 'error');
+                    return;
+                }
                 const idx = appState.tasks.findIndex(t => t.id === origId);
                 if (idx !== -1) {
                     appState.tasks[idx] = { id, name, category, weight, qualification, teacherId, status };
