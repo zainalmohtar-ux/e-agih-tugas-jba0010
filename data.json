@@ -1,947 +1,909 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-28T09:19:51.592Z",
+  "updatedAt": "2026-11-28T09:41:12.551Z",
   "idealRange": {
     "min": 20,
     "max": 30
   },
   "categories": [
     {
-      "id": "K01",
-      "name": "PENTADBIRAN & PENGURUSAN",
-      "color": "purple",
-      "badge": "bg-purple-100 text-purple-800 border-purple-200",
-      "hex": "#9333ea"
+      "id": "B01",
+      "name": "Pentadbiran",
+      "badge": "bg-purple-100 text-purple-800 border-purple-200"
     },
     {
-      "id": "K02",
-      "name": "KURIKULUM",
-      "color": "blue",
-      "badge": "bg-blue-100 text-blue-800 border-blue-200",
-      "hex": "#2563eb"
+      "id": "B02",
+      "name": "Kurikulum",
+      "badge": "bg-blue-100 text-blue-800 border-blue-200"
     },
     {
-      "id": "K03",
-      "name": "HAL EHWAL MURID",
-      "color": "teal",
-      "badge": "bg-teal-100 text-teal-800 border-teal-200",
-      "hex": "#14b8a6"
+      "id": "B03",
+      "name": "Hal Ehwal Murid",
+      "badge": "bg-teal-100 text-teal-800 border-teal-200"
     },
     {
-      "id": "K04",
-      "name": "KOKURIKULUM",
-      "color": "orange",
-      "badge": "bg-orange-100 text-orange-800 border-orange-200",
-      "hex": "#f97316"
+      "id": "B04",
+      "name": "Kokurikulum",
+      "badge": "bg-orange-100 text-orange-800 border-orange-200"
     },
     {
-      "id": "K05",
-      "name": "PENGURUSAN KELAS",
-      "color": "indigo",
-      "badge": "bg-indigo-100 text-indigo-800 border-indigo-200",
-      "hex": "#6366f1"
+      "id": "B05",
+      "name": "Pengurusan Kelas",
+      "badge": "bg-indigo-100 text-indigo-800 border-indigo-200"
     },
     {
-      "id": "K06",
-      "name": "KEWANGAN & ASET",
-      "color": "slate",
-      "badge": "bg-slate-100 text-slate-800 border-slate-200",
-      "hex": "#64748b"
+      "id": "B06",
+      "name": "Peperiksaan dan Pentaksiran",
+      "badge": "bg-sky-100 text-sky-800 border-sky-200"
     },
     {
-      "id": "K07",
-      "name": "ICT & DIGITAL",
-      "color": "cyan",
-      "badge": "bg-cyan-100 text-cyan-800 border-cyan-200",
-      "hex": "#06b6d4"
+      "id": "B07",
+      "name": "Data dan Maklumat",
+      "badge": "bg-cyan-100 text-cyan-800 border-cyan-200"
     },
     {
-      "id": "K08",
-      "name": "PUSAT SUMBER & NILAM",
-      "color": "emerald",
-      "badge": "bg-emerald-100 text-emerald-800 border-emerald-200",
-      "hex": "#10b981"
+      "id": "B08",
+      "name": "Kewangan",
+      "badge": "bg-emerald-100 text-emerald-800 border-emerald-200"
     },
     {
-      "id": "K09",
-      "name": "KEBAJIKAN & BANTUAN",
-      "color": "amber",
-      "badge": "bg-amber-100 text-amber-800 border-amber-200",
-      "hex": "#f59e0b"
+      "id": "B09",
+      "name": "Aset dan Inventori",
+      "badge": "bg-amber-100 text-amber-800 border-amber-200"
     },
     {
-      "id": "K10",
-      "name": "3K (KESELAMATAN/KEBERSIHAN)",
-      "color": "lime",
-      "badge": "bg-lime-100 text-lime-800 border-lime-200",
-      "hex": "#84cc16"
+      "id": "B10",
+      "name": "Pembangunan Profesional",
+      "badge": "bg-fuchsia-100 text-fuchsia-800 border-fuchsia-200"
     },
     {
-      "id": "K11",
-      "name": "DISIPLIN & PENGAWAS",
-      "color": "rose",
-      "badge": "bg-rose-100 text-rose-800 border-rose-200",
-      "hex": "#f43f5e"
+      "id": "B11",
+      "name": "Keceriaan dan Keselamatan",
+      "badge": "bg-lime-100 text-lime-800 border-lime-200"
     },
     {
-      "id": "K12",
-      "name": "SUKAN & PERMAINAN",
-      "color": "sky",
-      "badge": "bg-sky-100 text-sky-800 border-sky-200",
-      "hex": "#0ea5e9"
-    },
-    {
-      "id": "K13",
-      "name": "UNIT BERUNIFORM",
-      "color": "fuchsia",
-      "badge": "bg-fuchsia-100 text-fuchsia-800 border-fuchsia-200",
-      "hex": "#d946ef"
-    },
-    {
-      "id": "K14",
-      "name": "KELAB & PERSATUAN",
-      "color": "violet",
-      "badge": "bg-violet-100 text-violet-800 border-violet-200",
-      "hex": "#8b5cf6"
+      "id": "B12",
+      "name": "Hubungan Komuniti",
+      "badge": "bg-rose-100 text-rose-800 border-rose-200"
     }
   ],
   "teachers": [
     {
       "id": "G001",
-      "name": "EN. AHMAD HARIZ AIMAN",
-      "position": "GURU PENOLONG",
-      "option": "BAHASA MELAYU",
-      "status": "Aktif",
-      "maxLoad": 30
-    },
-    {
-      "id": "G002",
-      "name": "PN. SITI NURHALIZA BINTI OMAR",
-      "position": "GURU PENOLONG",
-      "option": "MATEMATIK",
-      "status": "Aktif",
-      "maxLoad": 30
-    },
-    {
-      "id": "G003",
-      "name": "EN. MOHD ZULKIFLI BIN HASSAN",
-      "position": "GURU PENOLONG",
-      "option": "SAINS",
-      "status": "Aktif",
-      "maxLoad": 30
-    },
-    {
-      "id": "G004",
-      "name": "PN. NORAZLINA BINTI YUSOF",
+      "name": "EN. AHMAD HARIZ AIMAN BIN HISHAMMUDIN",
       "position": "GURU PENOLONG",
       "option": "BAHASA INGGERIS",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
-      "id": "G005",
-      "name": "USTAZ MOHD FAIZAL BIN IBRAHIM",
-      "position": "GURU PENDIDIKAN ISLAM",
+      "id": "G002",
+      "name": "EN. GHOZAHAR BIN GHOZI",
+      "position": "GURU PENOLONG",
       "option": "PENDIDIKAN ISLAM",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
+      "id": "G003",
+      "name": "EN. HASBUN NAZLI BIN KOMAR",
+      "position": "GURU PENOLONG",
+      "option": "PENDIDIKAN JASMANI",
+      "status": "Aktif",
+      "maxLoad": 30
+    },
+    {
+      "id": "G004",
+      "name": "EN. MOHAMAD JAMSARI BIN PARMO",
+      "position": "GURU PENOLONG",
+      "option": "PENGAJIAN MELAYU",
+      "status": "Aktif",
+      "maxLoad": 30
+    },
+    {
+      "id": "G005",
+      "name": "EN. MOHAMAD AZZRUL ARIFF BIN HAMSAN",
+      "position": "GURU PENOLONG",
+      "option": "BAHASA INGGERIS",
+      "status": "Aktif",
+      "maxLoad": 30
+    },
+    {
       "id": "G006",
-      "name": "USTAZAH FARAH WAHIDA BINTI ALI",
-      "position": "GURU PENDIDIKAN ISLAM",
-      "option": "BAHASA ARAB",
+      "name": "EN. M0HD HARITH BIN ABDUL RAHIM",
+      "position": "GURU PENOLONG",
+      "option": "BAHASA CINA",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
       "id": "G007",
-      "name": "PN. ROSNAH BINTI ABDULLAH",
-      "position": "GURU PRASEKOLAH",
-      "option": "PRASEKOLAH",
+      "name": "EN. NAIM SIDDIQI BIN MUHD SUHIMI",
+      "position": "GURU PENOLONG",
+      "option": "BAHASA ARAB",
       "status": "Aktif",
-      "maxLoad": 28
+      "maxLoad": 30
     },
     {
       "id": "G008",
-      "name": "EN. KHAIRUL ANUAR BIN RAZAK",
-      "position": "GURU PENOLONG",
-      "option": "PENDIDIKAN JASMANI",
+      "name": "CIK HJH. FARAH WAHIDA BINTI MOHD SOM",
+      "position": "PRA SEKOLAH",
+      "option": "PRA SEKOLAH",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
       "id": "G009",
-      "name": "PN. NURUL AIN BINTI KAMARUDIN",
-      "position": "GURU PEMULIHAN",
-      "option": "PEMULIHAN KHAS",
+      "name": "PN KAMALIAH BINTI SAABAN",
+      "position": "GURU PENOLONG",
+      "option": "BAHASA ARAB",
       "status": "Aktif",
-      "maxLoad": 28
+      "maxLoad": 30
     },
     {
       "id": "G010",
-      "name": "PN. HALIMATON SAADIAH BINTI MD NOOR",
-      "position": "GURU PERPUSTAKAAN & MEDIA",
-      "option": "PERPUSTAKAAN & MEDIA",
+      "name": "PN. MAHYUN BINTI MA’AROF",
+      "position": "PEMULIHAN",
+      "option": "PEMULIHAN",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
       "id": "G011",
-      "name": "EN. SHAHRUL NIZAM BIN ISMAIL",
-      "position": "GURU PENYELARAS BESTARI",
-      "option": "TMK / ICT",
+      "name": "PN. NORAZILAH BINTI SAMIJAN",
+      "position": "GURU PENOLONG",
+      "option": "MATEMATIK",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
       "id": "G012",
-      "name": "PN. ZURAINI BINTI MOHAMED",
+      "name": "PN. NOR HAZLILA BINTI BASIRAN",
       "position": "GURU PENOLONG",
-      "option": "SEJARAH",
+      "option": "MATEMATIK",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
       "id": "G013",
-      "name": "PN. HASLINDA BINTI ABU BAKAR",
-      "position": "GURU PENOLONG",
-      "option": "REKA BENTUK TEKNOLOGI",
+      "name": "PN. NORIZAN BINTI MOHD YUSOF",
+      "position": "GURU PUSAT SUMBER (PSS)",
+      "option": "BAHASA MELAYU",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
       "id": "G014",
-      "name": "EN. MUHAMMAD HAFIZ BIN JAMAL",
+      "name": "CIK NUR MAHIRA BINTI MOHAMAD ROBANI",
       "position": "GURU PENOLONG",
-      "option": "PENDIDIKAN SENI VISUAL",
+      "option": "PENDIDIKAN",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
       "id": "G015",
-      "name": "PN. NORHAYATI BINTI SULAIMAN",
+      "name": "CIK NUR MUIEZAH BINTI MUHYDIN",
       "position": "GURU PENOLONG",
-      "option": "BAHASA MELAYU",
+      "option": "SENI VISUAL",
       "status": "Aktif",
       "maxLoad": 30
     },
     {
       "id": "G016",
-      "name": "PN. SALINA BINTI OSMAN",
-      "position": "GURU BIMBINGAN & KAUNSELING",
-      "option": "BIMBINGAN & KAUNSELING",
+      "name": "PN. PUSPAWATI BINTI PARNI",
+      "position": "GURU PENOLONG",
+      "option": "BAHASA INGGERIS",
       "status": "Aktif",
-      "maxLoad": 28
+      "maxLoad": 30
     },
     {
       "id": "G017",
-      "name": "EN. AZMAN BIN RAHMAN",
-      "position": "GPK PENTADBIRAN",
-      "option": "MATEMATIK",
+      "name": "PN. SALBIAH BINTI BUANG",
+      "position": "GURU PENOLONG",
+      "option": "SEJARAH / BAHASA MELAYU",
       "status": "Aktif",
-      "maxLoad": 25
+      "maxLoad": 30
     },
     {
       "id": "G018",
-      "name": "PN. ROHANA BINTI KASSIM",
-      "position": "GPK HAL EHWAL MURID",
-      "option": "BAHASA MELAYU",
+      "name": "PN. SITI FATIMAH BINTI AHMAD",
+      "position": "GURU PENOLONG",
+      "option": "PENDIDIKAN ISLAM",
       "status": "Aktif",
-      "maxLoad": 25
+      "maxLoad": 30
     },
     {
       "id": "G019",
-      "name": "EN. RIDZUAN BIN HAMZAH",
-      "position": "GPK KOKURIKULUM",
-      "option": "PENDIDIKAN JASMANI",
+      "name": "PN. SITI NADIRA BINTI ABU SAMAH",
+      "position": "GURU PENOLONG",
+      "option": "PENDIDIKAN ISLAM",
       "status": "Aktif",
-      "maxLoad": 25
+      "maxLoad": 30
     }
   ],
   "tasks": [
     {
       "id": "T001",
-      "name": "Setiausaha Pentadbiran & Mesyuarat Guru",
-      "category": "PENTADBIRAN & PENGURUSAN",
+      "name": "Ketua Panitia Matematik",
+      "category": "Kurikulum",
       "weight": 8,
-      "qualification": "SEMUA",
-      "teacherId": "G001",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T002",
-      "name": "Penyelaras SKPM Kualiti @ Sekolah (SKPMg2)",
-      "category": "PENTADBIRAN & PENGURUSAN",
-      "weight": 8,
-      "qualification": "PENTADBIRAN",
-      "teacherId": "G017",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T003",
-      "name": "Penyelaras PBPPP & HRMIS Sekolah",
-      "category": "PENTADBIRAN & PENGURUSAN",
-      "weight": 7,
-      "qualification": "PENTADBIRAN",
-      "teacherId": "G017",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T004",
-      "name": "Setiausaha PIBG Sekolah",
-      "category": "PENTADBIRAN & PENGURUSAN",
-      "weight": 8,
-      "qualification": "SEMUA",
-      "teacherId": "G003",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T005",
-      "name": "Penyelaras Perhimpunan Rasmi & Protokol",
-      "category": "PENTADBIRAN & PENGURUSAN",
-      "weight": 5,
-      "qualification": "SEMUA",
-      "teacherId": "G001",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T006",
-      "name": "Penyelaras Dokumentasi & Buletin Sekolah",
-      "category": "PENTADBIRAN & PENGURUSAN",
-      "weight": 5,
-      "qualification": "BAHASA",
-      "teacherId": "G004",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T007",
-      "name": "Setiausaha Kurikulum Sekolah",
-      "category": "KURIKULUM",
-      "weight": 9,
-      "qualification": "KURIKULUM",
-      "teacherId": "G002",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T008",
-      "name": "Setiausaha Peperiksaan Dalaman & PBD",
-      "category": "KURIKULUM",
-      "weight": 9,
-      "qualification": "MATEMATIK / ICT",
-      "teacherId": "G002",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T009",
-      "name": "Setiausaha UASA & Pentaksiran Pusat",
-      "category": "KURIKULUM",
-      "weight": 8,
-      "qualification": "SEMUA",
-      "teacherId": "G004",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T010",
-      "name": "Penyelaras Jadual Waktu & Guru Ganti",
-      "category": "KURIKULUM",
-      "weight": 8,
-      "qualification": "ICT / MATEMATIK",
+      "qualification": "MATEMATIK",
       "teacherId": "G011",
       "status": "Disahkan"
     },
     {
-      "id": "T011",
-      "name": "Ketua Panitia Bahasa Melayu",
-      "category": "KURIKULUM",
-      "weight": 6,
-      "qualification": "BAHASA MELAYU",
-      "teacherId": "G015",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T012",
-      "name": "Ketua Panitia Bahasa Inggeris",
-      "category": "KURIKULUM",
-      "weight": 6,
-      "qualification": "BAHASA INGGERIS",
-      "teacherId": "G004",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T013",
-      "name": "Ketua Panitia Matematik",
-      "category": "KURIKULUM",
-      "weight": 6,
-      "qualification": "MATEMATIK",
-      "teacherId": "G002",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T014",
-      "name": "Ketua Panitia Sains",
-      "category": "KURIKULUM",
-      "weight": 6,
-      "qualification": "SAINS",
-      "teacherId": "G003",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T015",
-      "name": "Ketua Panitia Pendidikan Islam & Bahasa Arab",
-      "category": "KURIKULUM",
-      "weight": 6,
-      "qualification": "PENDIDIKAN ISLAM",
-      "teacherId": "G005",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T016",
-      "name": "Ketua Panitia Sejarah",
-      "category": "KURIKULUM",
-      "weight": 5,
-      "qualification": "SEJARAH",
+      "id": "T002",
+      "name": "Setiausaha Unit Pentadbiran",
+      "category": "Pentadbiran",
+      "weight": 8,
+      "qualification": "SEMUA",
       "teacherId": "G012",
       "status": "Disahkan"
     },
     {
-      "id": "T017",
-      "name": "Ketua Panitia Reka Bentuk & Teknologi (RBT)",
-      "category": "KURIKULUM",
-      "weight": 5,
-      "qualification": "RBT",
+      "id": "T003",
+      "name": "Setiausaha JPKA / JKPAK",
+      "category": "Kewangan",
+      "weight": 9,
+      "qualification": "SEMUA",
+      "teacherId": "G004",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T004",
+      "name": "Juruaudit Dalaman",
+      "category": "Kewangan",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G018",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T005",
+      "name": "Pegawai Aset",
+      "category": "Aset dan Inventori",
+      "weight": 4,
+      "qualification": "SEMUA",
+      "teacherId": "G011",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T006",
+      "name": "Pegawai Pemeriksa Aset Alih",
+      "category": "Aset dan Inventori",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G019",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T007",
+      "name": "Setiausaha JPMS",
+      "category": "Data dan Maklumat",
+      "weight": 8,
+      "qualification": "SEMUA",
       "teacherId": "G013",
       "status": "Disahkan"
     },
     {
-      "id": "T018",
-      "name": "Ketua Panitia Pendidikan Jasmani & Kesihatan",
-      "category": "KURIKULUM",
-      "weight": 5,
-      "qualification": "PENDIDIKAN JASMANI",
-      "teacherId": "G008",
+      "id": "T008",
+      "name": "ketua panitia RBT",
+      "category": "Kurikulum",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G003",
       "status": "Disahkan"
     },
     {
-      "id": "T019",
-      "name": "Ketua Panitia Pendidikan Seni Visual & Muzik",
-      "category": "KURIKULUM",
-      "weight": 5,
-      "qualification": "PSV",
+      "id": "T009",
+      "name": "penyelaras sivik",
+      "category": "Kurikulum",
+      "weight": 6,
+      "qualification": "SEMUA",
       "teacherId": "G014",
       "status": "Disahkan"
     },
     {
-      "id": "T020",
-      "name": "Penyelaras Pemulihan Khas & Intervensi 3M",
-      "category": "KURIKULUM",
+      "id": "T010",
+      "name": "Penyelaras EMIS / SK@S / SSQS",
+      "category": "Data dan Maklumat",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G005",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T011",
+      "name": "Penyelaras e-SPLG / SPLKPM",
+      "category": "Pembangunan Profesional",
+      "weight": 5,
+      "qualification": "SEMUA",
+      "teacherId": "G010",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T012",
+      "name": "Setiausaha Unit Kurikulum",
+      "category": "Kurikulum",
+      "weight": 9,
+      "qualification": "SEMUA",
+      "teacherId": "G016",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T013",
+      "name": "Penyelaras Dialog Prestasi",
+      "category": "Kurikulum",
+      "weight": 4,
+      "qualification": "SEMUA",
+      "teacherId": "G001",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T014",
+      "name": "Penyelaras Pencerapan dan Semakan Hasil Kerja",
+      "category": "Kurikulum",
       "weight": 7,
-      "qualification": "PEMULIHAN KHAS",
+      "qualification": "SEMUA",
+      "teacherId": "G008",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T015",
+      "name": "Penyelaras JDT FC",
+      "category": "Kurikulum",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G001",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T016",
+      "name": "penyelaras segak",
+      "category": "Kokurikulum",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G006",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T017",
+      "name": "Penyelaras RMT dan Susu",
+      "category": "Hal Ehwal Murid",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G015",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T018",
+      "name": "ketua panitia bahasa arab",
+      "category": "Kurikulum",
+      "weight": 8,
+      "qualification": "SEMUA",
       "teacherId": "G009",
       "status": "Disahkan"
     },
     {
-      "id": "T021",
-      "name": "Penyelaras Prasekolah",
-      "category": "KURIKULUM",
-      "weight": 7,
-      "qualification": "PRASEKOLAH",
+      "id": "T019",
+      "name": "Setiausaha PBD dan UASA",
+      "category": "Peperiksaan dan Pentaksiran",
+      "weight": 9,
+      "qualification": "SEMUA",
       "teacherId": "G007",
       "status": "Disahkan"
     },
     {
-      "id": "T022",
-      "name": "Penyelaras Program Transisi Tahun 1",
-      "category": "KURIKULUM",
-      "weight": 5,
+      "id": "T020",
+      "name": "Setiausaha Pentaksiran Psikometrik",
+      "category": "Peperiksaan dan Pentaksiran",
+      "weight": 6,
       "qualification": "SEMUA",
+      "teacherId": "G017",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T021",
+      "name": "Ketua Panitia Bahasa Melayu",
+      "category": "Kurikulum",
+      "weight": 8,
+      "qualification": "BAHASA MELAYU",
+      "teacherId": "G013",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T022",
+      "name": "Ketua Panitia Bahasa Inggeris",
+      "category": "Kurikulum",
+      "weight": 8,
+      "qualification": "BAHASA INGGERIS",
       "teacherId": "G015",
       "status": "Disahkan"
     },
     {
       "id": "T023",
-      "name": "Penyelaras MBMMBI & HIP",
-      "category": "KURIKULUM",
-      "weight": 5,
-      "qualification": "BAHASA",
-      "teacherId": "G004",
+      "name": "Ketua Panitia Pendidikan Islam",
+      "category": "Kurikulum",
+      "weight": 8,
+      "qualification": "PENDIDIKAN ISLAM",
+      "teacherId": "G017",
       "status": "Disahkan"
     },
     {
       "id": "T024",
-      "name": "Setiausaha Hal Ehwal Murid (HEM)",
-      "category": "HAL EHWAL MURID",
-      "weight": 9,
-      "qualification": "HEM",
-      "teacherId": "G012",
+      "name": "Ketua Panitia Sejarah",
+      "category": "Kurikulum",
+      "weight": 8,
+      "qualification": "SEJARAH",
+      "teacherId": "G016",
       "status": "Disahkan"
     },
     {
       "id": "T025",
-      "name": "Penyelaras APDM & Kehadiran Murid",
-      "category": "HAL EHWAL MURID",
+      "name": "Ketua Panitia Pendidikan Jasmani",
+      "category": "Kurikulum",
       "weight": 8,
-      "qualification": "ICT / HEM",
-      "teacherId": "G018",
+      "qualification": "PENDIDIKAN JASMANI",
+      "teacherId": "G006",
       "status": "Disahkan"
     },
     {
       "id": "T026",
-      "name": "Penyelaras Bimbingan, Kaunseling & PPDa",
-      "category": "HAL EHWAL MURID",
-      "weight": 7,
-      "qualification": "KAUNSELING",
-      "teacherId": "G016",
+      "name": "Ketua Panitia Pendidikan Seni Visual",
+      "category": "Kurikulum",
+      "weight": 8,
+      "qualification": "SENI VISUAL",
+      "teacherId": "G014",
       "status": "Disahkan"
     },
     {
       "id": "T027",
-      "name": "Penyelaras Sekolah Penyayang & Ziarah Cakna",
-      "category": "HAL EHWAL MURID",
-      "weight": 6,
-      "qualification": "KAUNSELING",
-      "teacherId": "G016",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T028",
-      "name": "Penyelaras Pendaftaran & Pertukaran Murid",
-      "category": "HAL EHWAL MURID",
-      "weight": 5,
-      "qualification": "HEM",
-      "teacherId": "G018",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T029",
-      "name": "Setiausaha Kokurikulum Sekolah",
-      "category": "KOKURIKULUM",
+      "name": "Setiausaha Unit HEM",
+      "category": "Hal Ehwal Murid",
       "weight": 9,
-      "qualification": "KOKURIKULUM",
-      "teacherId": "G008",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T030",
-      "name": "Penyelaras PAJSK & SEGAK",
-      "category": "KOKURIKULUM",
-      "weight": 8,
-      "qualification": "PENDIDIKAN JASMANI",
-      "teacherId": "G008",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T031",
-      "name": "Penyelaras Perhimpunan Bulanan Kokurikulum",
-      "category": "KOKURIKULUM",
-      "weight": 5,
-      "qualification": "KOKURIKULUM",
-      "teacherId": "G019",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T032",
-      "name": "Penyelaras Lawatan Sambil Belajar & Perkhemahan",
-      "category": "KOKURIKULUM",
-      "weight": 6,
-      "qualification": "KOKURIKULUM",
-      "teacherId": "G019",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T033",
-      "name": "Guru Kelas Tahun 1 Bestari",
-      "category": "PENGURUSAN KELAS",
-      "weight": 7,
-      "qualification": "SEMUA",
-      "teacherId": "G015",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T034",
-      "name": "Guru Kelas Tahun 2 Bestari",
-      "category": "PENGURUSAN KELAS",
-      "weight": 7,
       "qualification": "SEMUA",
       "teacherId": "G009",
       "status": "Disahkan"
     },
     {
-      "id": "T035",
-      "name": "Guru Kelas Tahun 3 Bestari",
-      "category": "PENGURUSAN KELAS",
-      "weight": 7,
+      "id": "T028",
+      "name": "Penyelaras APDM dan Pendaftaran Murid",
+      "category": "Data dan Maklumat",
+      "weight": 3,
       "qualification": "SEMUA",
-      "teacherId": "G006",
+      "teacherId": "G005",
       "status": "Disahkan"
     },
     {
-      "id": "T036",
-      "name": "Guru Kelas Tahun 4 Bestari",
-      "category": "PENGURUSAN KELAS",
+      "id": "T029",
+      "name": "Penyelaras Bimbingan dan Kaunseling",
+      "category": "Hal Ehwal Murid",
       "weight": 7,
+      "qualification": "SEMUA",
+      "teacherId": "G017",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T030",
+      "name": "Penyelaras SPBT",
+      "category": "Hal Ehwal Murid",
+      "weight": 7,
+      "qualification": "SEMUA",
+      "teacherId": "G010",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T031",
+      "name": "Penyelaras Kantin",
+      "category": "Hal Ehwal Murid",
+      "weight": 7,
+      "qualification": "SEMUA",
+      "teacherId": "G007",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T032",
+      "name": "Penyelaras KWAMP dan Bantuan Murid",
+      "category": "Hal Ehwal Murid",
+      "weight": 6,
       "qualification": "SEMUA",
       "teacherId": "G013",
       "status": "Disahkan"
     },
     {
-      "id": "T037",
-      "name": "Guru Kelas Tahun 5 Bestari",
-      "category": "PENGURUSAN KELAS",
-      "weight": 7,
+      "id": "T033",
+      "name": "Penyelaras Disiplin SSDM dan Pengawas",
+      "category": "Hal Ehwal Murid",
+      "weight": 9,
       "qualification": "SEMUA",
-      "teacherId": "G014",
+      "teacherId": "G011",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T034",
+      "name": "Penyelaras Kesihatan Murid",
+      "category": "Hal Ehwal Murid",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G018",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T035",
+      "name": "Penyelaras Kebersihan Sekolah",
+      "category": "Keceriaan dan Keselamatan",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G002",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T036",
+      "name": "Penyelaras Keselamatan Sekolah",
+      "category": "Keceriaan dan Keselamatan",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G002",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T037",
+      "name": "Penyelaras PPDa",
+      "category": "Hal Ehwal Murid",
+      "weight": 5,
+      "qualification": "SEMUA",
+      "teacherId": "G016",
       "status": "Disahkan"
     },
     {
       "id": "T038",
-      "name": "Guru Kelas Tahun 6 Bestari",
-      "category": "PENGURUSAN KELAS",
-      "weight": 8,
+      "name": "Penyelaras Guru Penyayang",
+      "category": "Hal Ehwal Murid",
+      "weight": 5,
+      "qualification": "SEMUA",
+      "teacherId": "G009",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T039",
+      "name": "Penyelaras Sarana dan Pemuafakatan Sekolah",
+      "category": "Hubungan Komuniti",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G008",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T040",
+      "name": "Setiausaha Unit Kokurikulum",
+      "category": "Kokurikulum",
+      "weight": 9,
       "qualification": "SEMUA",
       "teacherId": "G001",
       "status": "Disahkan"
     },
     {
-      "id": "T039",
-      "name": "Guru Kelas Prasekolah Seri Chantek",
-      "category": "PENGURUSAN KELAS",
-      "weight": 8,
-      "qualification": "PRASEKOLAH",
-      "teacherId": "G007",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T040",
-      "name": "Pegawai Aset & Pengurusan Harta Modal (SPA)",
-      "category": "KEWANGAN & ASET",
-      "weight": 7,
-      "qualification": "ASET / KEWANGAN",
-      "teacherId": "G013",
-      "status": "Disahkan"
-    },
-    {
       "id": "T041",
-      "name": "Pemeriksa Kira-Kira Dalaman Akaun Sekolah",
-      "category": "KEWANGAN & ASET",
-      "weight": 5,
-      "qualification": "MATEMATIK",
-      "teacherId": "G002",
+      "name": "Setiausaha Sukan",
+      "category": "Kokurikulum",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G003",
       "status": "Disahkan"
     },
     {
       "id": "T042",
-      "name": "Jawatankuasa Sebut Harga & Perolehan Sekolah",
-      "category": "KEWANGAN & ASET",
+      "name": "Setiausaha PAJSK",
+      "category": "Kokurikulum",
       "weight": 5,
-      "qualification": "PENTADBIRAN",
-      "teacherId": "G017",
+      "qualification": "SEMUA",
+      "teacherId": "G019",
       "status": "Disahkan"
     },
     {
       "id": "T043",
-      "name": "Guru Penyelaras Bestari / Admin DELIMa KPM",
-      "category": "ICT & DIGITAL",
-      "weight": 9,
-      "qualification": "ICT",
-      "teacherId": "G011",
+      "name": "Penyelaras Unit Beruniform",
+      "category": "Kokurikulum",
+      "weight": 5,
+      "qualification": "SEMUA",
+      "teacherId": "G005",
       "status": "Disahkan"
     },
     {
       "id": "T044",
-      "name": "Penyelaras Makmal Komputer & Peralatan ICT",
-      "category": "ICT & DIGITAL",
-      "weight": 6,
-      "qualification": "ICT",
-      "teacherId": "G011",
+      "name": "Penyelaras Kelab dan Persatuan",
+      "category": "Kokurikulum",
+      "weight": 5,
+      "qualification": "SEMUA",
+      "teacherId": "G001",
       "status": "Disahkan"
     },
     {
       "id": "T045",
-      "name": "Penyelaras Portal Rasmi & Media Sosial Sekolah",
-      "category": "ICT & DIGITAL",
+      "name": "Penyelaras Sukan dan Permainan",
+      "category": "Kokurikulum",
       "weight": 5,
-      "qualification": "ICT",
-      "teacherId": "G014",
+      "qualification": "SEMUA",
+      "teacherId": "G003",
       "status": "Disahkan"
     },
     {
       "id": "T046",
-      "name": "Guru Perpustakaan & Media (GPM)",
-      "category": "PUSAT SUMBER & NILAM",
-      "weight": 9,
-      "qualification": "PSS / MEDIA",
+      "name": "Penyelaras Rumah Sukan",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
       "teacherId": "G010",
       "status": "Disahkan"
     },
     {
       "id": "T047",
-      "name": "Penyelaras Program NILAM & Galakan Membaca",
-      "category": "PUSAT SUMBER & NILAM",
-      "weight": 6,
-      "qualification": "BAHASA / PSS",
-      "teacherId": "G010",
+      "name": "Jurulatih Pasukan Sekolah",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G003",
       "status": "Disahkan"
     },
     {
       "id": "T048",
-      "name": "Penyelaras Bilik Tayang & Bahan Bantu Mengajar",
-      "category": "PUSAT SUMBER & NILAM",
-      "weight": 5,
-      "qualification": "PSS",
-      "teacherId": "G010",
+      "name": "Guru Kelas 1 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G009",
       "status": "Disahkan"
     },
     {
       "id": "T049",
-      "name": "Penyelaras Skim Pinjaman Buku Teks (SPBT)",
-      "category": "KEBAJIKAN & BANTUAN",
+      "name": "Guru Kelas 1 Bijak",
+      "category": "Pengurusan Kelas",
       "weight": 8,
-      "qualification": "HEM",
-      "teacherId": "G006",
+      "qualification": "SEMUA",
+      "teacherId": "G019",
       "status": "Disahkan"
     },
     {
       "id": "T050",
-      "name": "Penyelaras Rancangan Makanan Tambahan (RMT)",
-      "category": "KEBAJIKAN & BANTUAN",
+      "name": "Guru Kelas 2 Cerdik",
+      "category": "Pengurusan Kelas",
       "weight": 8,
-      "qualification": "HEM",
-      "teacherId": "G005",
+      "qualification": "SEMUA",
+      "teacherId": "G006",
       "status": "Disahkan"
     },
     {
       "id": "T051",
-      "name": "Penyelaras KWAPM, BAP & Bantuan Kebajikan",
-      "category": "KEBAJIKAN & BANTUAN",
-      "weight": 7,
-      "qualification": "HEM",
-      "teacherId": "G012",
+      "name": "Guru Kelas 2 Bijak",
+      "category": "Pengurusan Kelas",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G005",
       "status": "Disahkan"
     },
     {
       "id": "T052",
-      "name": "Penyelaras Program Susu Sekolah (PSS)",
-      "category": "KEBAJIKAN & BANTUAN",
-      "weight": 5,
-      "qualification": "HEM",
-      "teacherId": "G009",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T053",
-      "name": "Penyelaras Tabung Kebajikan & Takaful Murid",
-      "category": "KEBAJIKAN & BANTUAN",
-      "weight": 4,
-      "qualification": "HEM",
-      "teacherId": "G016",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T054",
-      "name": "Penyelaras 3K (Keselamatan, Kebersihan & Kesihatan)",
-      "category": "3K (KESELAMATAN/KEBERSIHAN)",
-      "weight": 7,
-      "qualification": "HEM",
-      "teacherId": "G003",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T055",
-      "name": "Penyelaras Kesihatan, Pergigian & Denggi",
-      "category": "3K (KESELAMATAN/KEBERSIHAN)",
-      "weight": 5,
-      "qualification": "SAINS",
-      "teacherId": "G003",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T056",
-      "name": "Penyelaras Keselamatan Kebakaran & Bencana",
-      "category": "3K (KESELAMATAN/KEBERSIHAN)",
-      "weight": 5,
-      "qualification": "SEMUA",
-      "teacherId": "G013",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T057",
-      "name": "Penyelaras Keceriaan Kantin & Taman Sekolah",
-      "category": "3K (KESELAMATAN/KEBERSIHAN)",
-      "weight": 5,
-      "qualification": "PSV",
-      "teacherId": "G014",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T058",
-      "name": "Ketua Guru Disiplin & SSDM Sekolah",
-      "category": "DISIPLIN & PENGAWAS",
+      "name": "Guru Kelas 3 Cerdik",
+      "category": "Pengurusan Kelas",
       "weight": 8,
-      "qualification": "DISIPLIN",
-      "teacherId": "G005",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T059",
-      "name": "Guru Penasihat Badan Pengawas Sekolah",
-      "category": "DISIPLIN & PENGAWAS",
-      "weight": 7,
-      "qualification": "DISIPLIN",
-      "teacherId": "G001",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T060",
-      "name": "Penyelaras Pengawas Pusat Sumber Sekolah",
-      "category": "DISIPLIN & PENGAWAS",
-      "weight": 5,
-      "qualification": "PSS",
-      "teacherId": "G010",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T061",
-      "name": "Setiausaha Sukan Sekolah & Kejohanan Tahunan",
-      "category": "SUKAN & PERMAINAN",
-      "weight": 8,
-      "qualification": "PENDIDIKAN JASMANI",
-      "teacherId": "G008",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T062",
-      "name": "Guru Penasihat Kelab Bola Sepak & Futsal",
-      "category": "SUKAN & PERMAINAN",
-      "weight": 5,
-      "qualification": "SUKAN",
-      "teacherId": "G019",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T063",
-      "name": "Guru Penasihat Kelab Bola Jaring",
-      "category": "SUKAN & PERMAINAN",
-      "weight": 5,
-      "qualification": "SUKAN",
-      "teacherId": "G015",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T064",
-      "name": "Guru Penasihat Kelab Badminton & Olahraga",
-      "category": "SUKAN & PERMAINAN",
-      "weight": 5,
-      "qualification": "SUKAN",
-      "teacherId": "G012",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T065",
-      "name": "Ketua Rumah Sukan Merah (Satria)",
-      "category": "SUKAN & PERMAINAN",
-      "weight": 4,
       "qualification": "SEMUA",
-      "teacherId": "G006",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T066",
-      "name": "Ketua Rumah Sukan Biru (Wira)",
-      "category": "SUKAN & PERMAINAN",
-      "weight": 4,
-      "qualification": "SEMUA",
-      "teacherId": "G009",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T067",
-      "name": "Penyelaras Badan Beruniform Sekolah",
-      "category": "UNIT BERUNIFORM",
-      "weight": 6,
-      "qualification": "KOKURIKULUM",
-      "teacherId": "G019",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T068",
-      "name": "Guru Pemimpin Pengakap Kanak-Kanak",
-      "category": "UNIT BERUNIFORM",
-      "weight": 5,
-      "qualification": "BERUNIFORM",
-      "teacherId": "G003",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T069",
-      "name": "Guru Pemimpin Tunas Kadet Remaja Sekolah (TKRS)",
-      "category": "UNIT BERUNIFORM",
-      "weight": 5,
-      "qualification": "BERUNIFORM",
-      "teacherId": "G011",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T070",
-      "name": "Guru Pemimpin Pergerakan Puteri Islam (PPIM)",
-      "category": "UNIT BERUNIFORM",
-      "weight": 5,
-      "qualification": "PENDIDIKAN ISLAM",
-      "teacherId": "G006",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T071",
-      "name": "Guru Pemimpin Bulan Sabit Merah Malaysia (BSMM)",
-      "category": "UNIT BERUNIFORM",
-      "weight": 5,
-      "qualification": "BERUNIFORM",
-      "teacherId": "G007",
-      "status": "Disahkan"
-    },
-    {
-      "id": "T072",
-      "name": "Penyelaras Kelab & Persatuan Akademik",
-      "category": "KELAB & PERSATUAN",
-      "weight": 6,
-      "qualification": "KOKURIKULUM",
       "teacherId": "G018",
       "status": "Disahkan"
     },
     {
-      "id": "T073",
-      "name": "Guru Penasihat Persatuan Bahasa (BM & BI)",
-      "category": "KELAB & PERSATUAN",
-      "weight": 4,
-      "qualification": "BAHASA",
-      "teacherId": "G004",
+      "id": "T053",
+      "name": "Guru Kelas 4 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G014",
       "status": "Disahkan"
     },
     {
-      "id": "T074",
-      "name": "Guru Penasihat Kelab STEM (Sains & Matematik)",
-      "category": "KELAB & PERSATUAN",
-      "weight": 4,
-      "qualification": "SAINS / MATEMATIK",
+      "id": "T054",
+      "name": "Guru Kelas 4 Bijak",
+      "category": "Pengurusan Kelas",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G001",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T055",
+      "name": "Guru Kelas 5 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G011",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T056",
+      "name": "Guru Kelas 5 Bijak",
+      "category": "Pengurusan Kelas",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G016",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T057",
+      "name": "Guru Kelas 6 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G015",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T058",
+      "name": "Penolong Guru Kelas 1 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G010",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T059",
+      "name": "Penolong Guru Kelas 1 Bijak",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G010",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T060",
+      "name": "Penolong Guru Kelas 2 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
       "teacherId": "G002",
       "status": "Disahkan"
     },
     {
-      "id": "T075",
-      "name": "Guru Penasihat Persatuan Agama Islam & Jawi",
-      "category": "KELAB & PERSATUAN",
+      "id": "T061",
+      "name": "Penolong Guru Kelas 2 Bijak",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G012",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T062",
+      "name": "Penolong Guru Kelas 3 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G004",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T063",
+      "name": "Penolong Guru Kelas 4 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G012",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T064",
+      "name": "Penolong Guru Kelas 4 Bijak",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G002",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T065",
+      "name": "Penolong Guru Kelas 5 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G003",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T066",
+      "name": "Penolong Guru Kelas 5 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G007",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T067",
+      "name": "Penolong Guru Kelas 6 Cerdik",
+      "category": "Pengurusan Kelas",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G017",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T068",
+      "name": "Ketua Panitia Sains",
+      "category": "Kurikulum",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G012",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T069",
+      "name": "Kedai Buku Sekolah",
+      "category": "Pentadbiran",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G017",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T070",
+      "name": "Pengerusi Bilik Guru",
+      "category": "Pentadbiran",
+      "weight": 5,
+      "qualification": "SEMUA",
+      "teacherId": "G015",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T071",
+      "name": "Penyelaras Lawatan Sekolah",
+      "category": "Hal Ehwal Murid",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G015",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T072",
+      "name": "Penyelaras Pusat Sumber",
+      "category": "Pentadbiran",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G019",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T073",
+      "name": "Penyelaras Nilam",
+      "category": "Pentadbiran",
+      "weight": 6,
+      "qualification": "SEMUA",
+      "teacherId": "G007",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T074",
+      "name": "Penyelaras TVPSS",
+      "category": "Pentadbiran",
       "weight": 4,
-      "qualification": "PENDIDIKAN ISLAM",
+      "qualification": "SEMUA",
       "teacherId": "G005",
       "status": "Disahkan"
     },
     {
+      "id": "T075",
+      "name": "Penyelaras ICT",
+      "category": "Pentadbiran",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G019",
+      "status": "Disahkan"
+    },
+    {
       "id": "T076",
-      "name": "Guru Penasihat Kelab Doktor Muda & Rukun Negara",
-      "category": "KELAB & PERSATUAN",
-      "weight": 4,
-      "qualification": "KAUNSELING",
-      "teacherId": "G016",
+      "name": "Penyelaras Smart Centre Sekolah",
+      "category": "Pentadbiran",
+      "weight": 3,
+      "qualification": "SEMUA",
+      "teacherId": "G006",
       "status": "Disahkan"
     }
   ]
