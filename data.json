@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-28T14:19:43.932Z",
+  "updatedAt": "2026-11-28T14:20:36.185Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -991,16 +991,6 @@
       "qualification": "SEMUA",
       "teacherId": "G008",
       "status": "Disahkan"
-    },
-    {
-      "id": "T078",
-      "name": "Menyapu",
-      "description": "Melaksanakan tugas dan tanggungjawab sebagai Menyapu di bawah bidang Pentadbiran.",
-      "category": "Pentadbiran",
-      "weight": 5,
-      "qualification": "SEMUA",
-      "teacherId": "",
-      "status": "Belum Diagih"
     }
   ]
 }
