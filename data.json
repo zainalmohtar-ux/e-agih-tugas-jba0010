@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-28T09:43:00.314Z",
+  "updatedAt": "2026-11-28T09:48:32.406Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -244,7 +244,7 @@
       "id": "T003",
       "name": "Setiausaha JPKA / JKPAK",
       "category": "Kewangan",
-      "weight": 9,
+      "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G004",
       "status": "Disahkan"
