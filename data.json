@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-11-30T08:02:50.931Z",
+  "updatedAt": "2026-11-30T08:04:47.469Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -356,7 +356,7 @@
       "id": "T014",
       "name": "Penyelaras Pencerapan dan Semakan Hasil Kerja",
       "category": "Kurikulum",
-      "weight": 7,
+      "weight": 5,
       "qualification": "SEMUA",
       "teacherId": "G008",
       "status": "Disahkan",
