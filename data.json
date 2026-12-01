@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:32:52.640Z",
+  "updatedAt": "2026-12-01T14:33:39.861Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1080,6 +1080,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G007",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T087",
+      "name": "Penyelaras Bantuan Asnaf & Anak Yatim",
+      "description": "Mengenal pasti dan mengemas kini maklumat murid asnaf serta anak yatim, menyelaras permohonan bantuan, mengurus rekod penerima dan memastikan kebajikan murid sentiasa diberi perhatian.",
+      "category": "Hal Ehwal Murid",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G017",
       "status": "Disahkan"
     }
   ]
