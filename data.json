@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:35:18.276Z",
+  "updatedAt": "2026-12-01T14:36:03.155Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1120,6 +1120,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G017",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T091",
+      "name": "Penyelaras Pengakap",
+      "description": "Mengurus dan menyelaras aktiviti Persekutuan Pengakap Malaysia, mengendalikan pendaftaran ahli, merancang latihan kepengakapan serta memantau penyertaan murid dalam perkhemahan dan aktiviti luar.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G015",
       "status": "Disahkan"
     }
   ]
