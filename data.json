@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:40:22.693Z",
+  "updatedAt": "2026-12-01T14:42:36.706Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -671,16 +671,6 @@
       "teacherId": "G003",
       "status": "Disahkan",
       "description": "Menyelaras latihan dan aktiviti mingguan Kelab Sukan dan Permainan (1Murid 1Sukan) serta pemilihan bakat sukan sekolah."
-    },
-    {
-      "id": "T046",
-      "name": "Penyelaras Rumah Sukan",
-      "category": "Kokurikulum",
-      "weight": 2,
-      "qualification": "SEMUA",
-      "teacherId": "G010",
-      "status": "Disahkan",
-      "description": "Menyelaras pembahagian ahli rumah sukan murid dan guru penasihat serta jadual latihan rumah sukan."
     },
     {
       "id": "T047",
