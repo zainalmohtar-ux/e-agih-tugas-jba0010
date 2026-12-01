@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:36:03.155Z",
+  "updatedAt": "2026-12-01T14:36:33.024Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1130,6 +1130,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G015",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T092",
+      "name": "Penyelaras Kelab Rukun Negara",
+      "description": "Merancang dan melaksanakan aktiviti penghayatan prinsip Rukun Negara, memupuk semangat patriotisme, perpaduan dan keharmonian serta menyelaras penyertaan murid dalam program berkaitan kenegaraan.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G010",
       "status": "Disahkan"
     }
   ]
