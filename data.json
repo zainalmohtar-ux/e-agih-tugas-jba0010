@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:34:11.061Z",
+  "updatedAt": "2026-12-01T14:34:50.637Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1100,6 +1100,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G019",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T089",
+      "name": "Penyelaras TKRS",
+      "description": "Merancang, menyelaras dan memantau aktiviti Tunas Kadet Remaja Sekolah (TKRS), mengurus keahlian, latihan, perjumpaan serta penyertaan murid dalam aktiviti dan pertandingan.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G012",
       "status": "Disahkan"
     }
   ]
