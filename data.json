@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:33:39.861Z",
+  "updatedAt": "2026-12-01T14:34:11.061Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1090,6 +1090,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G017",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T088",
+      "name": "Penyelaras Tahun 1",
+      "description": "Menyelaras pengurusan kemasukan murid Tahun 1, mengurus pendaftaran dan dokumentasi, merancang program transisi serta memastikan kelancaran penyesuaian murid ke alam persekolahan.",
+      "category": "Hal Ehwal Murid",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G019",
       "status": "Disahkan"
     }
   ]
