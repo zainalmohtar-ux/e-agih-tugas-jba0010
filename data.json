@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T01:49:25.466Z",
+  "updatedAt": "2026-12-01T01:52:42.436Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1030,6 +1030,16 @@
       "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G013",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T082",
+      "name": "Guru Pemulihan",
+      "description": "Melaksanakan tugas dan tanggungjawab sebagai Guru Pemulihan di bawah bidang Kurikulum.",
+      "category": "Kurikulum",
+      "weight": 8,
+      "qualification": "SEMUA",
+      "teacherId": "G010",
       "status": "Disahkan"
     }
   ]
