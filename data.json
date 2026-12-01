@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:31:28.378Z",
+  "updatedAt": "2026-12-01T14:32:03.974Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1057,6 +1057,16 @@
       "name": "Penyelaras RTO (j-QAF)",
       "description": "Menyelaras pelaksanaan program RTO j-QAF, merancang aktiviti pemulihan dan pengukuhan, memantau pencapaian murid",
       "category": "Kurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G018",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T085",
+      "name": "Penyelaras Bantuan MAIJ",
+      "description": "Mengurus permohonan, mengenal pasti murid yang layak menerima bantuan MAIJ, menyelaras dokumentasi dan memastikan bantuan disampaikan kepada penerima yang berkelayakan.",
+      "category": "Hal Ehwal Murid",
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G018",
