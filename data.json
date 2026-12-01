@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:32:03.974Z",
+  "updatedAt": "2026-12-01T14:32:52.640Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1070,6 +1070,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G018",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T086",
+      "name": "Penyelaras BAP",
+      "description": "Menyelaras pengurusan Bantuan Awal Persekolahan (BAP), mengemas kini data penerima, mengurus dokumentasi pembayaran dan memastikan agihan bantuan dilaksanakan mengikut ketetapan KPM.",
+      "category": "Hal Ehwal Murid",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G007",
       "status": "Disahkan"
     }
   ]
