@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:37:33.718Z",
+  "updatedAt": "2026-12-01T14:38:01.846Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1160,6 +1160,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G005",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T095",
+      "name": "Penyelaras Kelab Alam Sekitar",
+      "description": "Merancang dan melaksanakan aktiviti kesedaran alam sekitar, menyelaras program kitar semula, penghijauan sekolah dan kebersihan serta memupuk budaya mencintai alam sekitar.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G019",
       "status": "Disahkan"
     }
   ]
