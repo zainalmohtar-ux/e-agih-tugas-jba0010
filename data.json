@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:36:33.024Z",
+  "updatedAt": "2026-12-01T14:37:04.784Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1140,6 +1140,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G010",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T093",
+      "name": "Penyelaras Kelab Doktor Muda",
+      "description": "Menyelaras aktiviti pendidikan kesihatan, mengurus latihan ahli Doktor Muda, melaksanakan kempen amalan hidup sihat serta meningkatkan kesedaran murid tentang penjagaan kesihatan dan kebersihan diri.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G011",
       "status": "Disahkan"
     }
   ]
