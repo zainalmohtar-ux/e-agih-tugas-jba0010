@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:39:58.670Z",
+  "updatedAt": "2026-12-01T14:40:22.693Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1210,6 +1210,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G003",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T100",
+      "name": "Penyelaras Ragbi",
+      "description": "Merancang dan mengendalikan latihan ragbi, membimbing kemahiran asas dan strategi permainan, memastikan keselamatan murid serta mengurus penyertaan pasukan dalam kejohanan.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G006",
       "status": "Disahkan"
     }
   ]
