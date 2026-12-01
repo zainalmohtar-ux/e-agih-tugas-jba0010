@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T01:01:15.531Z",
+  "updatedAt": "2026-12-01T01:47:22.499Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -428,7 +428,7 @@
       "category": "Kurikulum",
       "weight": 8,
       "qualification": "BAHASA MELAYU",
-      "teacherId": "G013",
+      "teacherId": "G014",
       "status": "Disahkan",
       "description": "Mempengerusikan panitia Bahasa Melayu, merancang program intervensi literasi dan pemulihan bahasa serta mengurus perolehan bahan panitia."
     },
