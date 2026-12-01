@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:39:28.296Z",
+  "updatedAt": "2026-12-01T14:39:58.670Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1200,6 +1200,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G018",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T099",
+      "name": "Penyelaras Dodgeball",
+      "description": "Menyelaras latihan dan aktiviti sukan dodgeball, membimbing kemahiran asas permainan, mengurus pemilihan pemain serta menyelaras penyertaan murid dalam pertandingan.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G003",
       "status": "Disahkan"
     }
   ]
