@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T01:00:04.277Z",
+  "updatedAt": "2026-12-01T01:00:54.651Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1010,6 +1010,16 @@
       "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G018",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T080",
+      "name": "Penyelaras Disiplin SSDM dan",
+      "description": "Melaksanakan tugas dan tanggungjawab sebagai Penyelaras Disiplin SSDM dan di bawah bidang Hal Ehwal Murid.",
+      "category": "Hal Ehwal Murid",
+      "weight": 5,
+      "qualification": "SEMUA",
+      "teacherId": "G001",
       "status": "Disahkan"
     }
   ]
