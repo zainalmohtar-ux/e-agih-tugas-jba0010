@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:42:36.706Z",
+  "updatedAt": "2026-12-01T14:44:19.836Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -256,7 +256,7 @@
       "id": "T004",
       "name": "Juruaudit Dalaman",
       "category": "Kewangan",
-      "weight": 6,
+      "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G018",
       "status": "Disahkan",
