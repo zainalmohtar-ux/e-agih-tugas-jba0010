@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:44:19.836Z",
+  "updatedAt": "2026-12-01T14:45:01.244Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -276,7 +276,7 @@
       "id": "T006",
       "name": "Pegawai Pemeriksa Aset Alih",
       "category": "Aset dan Inventori",
-      "weight": 6,
+      "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G019",
       "status": "Disahkan",
