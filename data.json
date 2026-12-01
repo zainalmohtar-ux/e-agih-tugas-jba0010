@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T01:52:42.436Z",
+  "updatedAt": "2026-12-01T02:02:20.008Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1040,6 +1040,16 @@
       "weight": 8,
       "qualification": "SEMUA",
       "teacherId": "G010",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T083",
+      "name": "Penyelaras STEM",
+      "description": "Melaksanakan tugas dan tanggungjawab sebagai Penyelaras STEM di bawah bidang Kokurikulum.",
+      "category": "Kokurikulum",
+      "weight": 4,
+      "qualification": "SEMUA",
+      "teacherId": "G012",
       "status": "Disahkan"
     }
   ]
