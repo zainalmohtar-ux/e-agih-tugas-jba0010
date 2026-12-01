@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:38:01.846Z",
+  "updatedAt": "2026-12-01T14:38:33.556Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1170,6 +1170,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G019",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T096",
+      "name": "Penyelaras Bola Sepak",
+      "description": "Merancang dan menyelaras latihan bola sepak, mengenal pasti serta membimbing bakat murid, mengurus pemilihan pasukan dan menyelaras penyertaan dalam kejohanan di peringkat sekolah dan luar sekolah.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G007",
       "status": "Disahkan"
     }
   ]
