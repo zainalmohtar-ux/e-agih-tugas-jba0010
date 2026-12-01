@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:38:33.556Z",
+  "updatedAt": "2026-12-01T14:39:03.383Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1180,6 +1180,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G007",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T097",
+      "name": "Penyelaras Bola Baling",
+      "description": "Mengurus latihan dan pembangunan kemahiran bola baling, mengenal pasti bakat murid, menyelaras pemilihan pemain serta mengurus penyertaan pasukan dalam pertandingan dan kejohanan.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G002",
       "status": "Disahkan"
     }
   ]
