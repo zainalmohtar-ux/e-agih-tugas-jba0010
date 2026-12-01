@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T01:48:11.064Z",
+  "updatedAt": "2026-12-01T01:49:25.466Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -558,7 +558,7 @@
       "category": "Hal Ehwal Murid",
       "weight": 6,
       "qualification": "SEMUA",
-      "teacherId": "G018",
+      "teacherId": "G002",
       "status": "Disahkan",
       "description": "Menyelaras lawatan pasukan kesihatan dan pergigian sekolah, mengurus bilik rawatan/kesihatan serta rekod kesihatan murid."
     },
