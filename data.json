@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:37:04.784Z",
+  "updatedAt": "2026-12-01T14:37:33.718Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1150,6 +1150,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G011",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T094",
+      "name": "Penyelaras Kelab Kebudayaan",
+      "description": "Merancang dan menyelaras aktiviti kesenian, kebudayaan dan warisan, mencungkil bakat murid dalam bidang seni serta mengurus penyertaan murid dalam persembahan dan pertandingan.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G005",
       "status": "Disahkan"
     }
   ]
