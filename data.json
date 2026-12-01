@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-01T14:34:50.637Z",
+  "updatedAt": "2026-12-01T14:35:18.276Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1110,6 +1110,16 @@
       "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G012",
+      "status": "Disahkan"
+    },
+    {
+      "id": "T090",
+      "name": "Penyelaras PPIM",
+      "description": "Menyelaras aktiviti Pergerakan Puteri Islam Malaysia (PPIM), mengurus keahlian, merancang perjumpaan mingguan, melaksanakan program pembangunan sahsiah dan mengurus penyertaan pertandingan.",
+      "category": "Kokurikulum",
+      "weight": 2,
+      "qualification": "SEMUA",
+      "teacherId": "G017",
       "status": "Disahkan"
     }
   ]
