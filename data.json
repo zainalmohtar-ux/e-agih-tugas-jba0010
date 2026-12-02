@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-02T01:31:37.884Z",
+  "updatedAt": "2026-12-02T01:32:01.689Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -916,7 +916,7 @@
       "id": "T072",
       "name": "Penyelaras Pusat Sumber",
       "category": "Pentadbiran",
-      "weight": 8,
+      "weight": 9,
       "qualification": "SEMUA",
       "teacherId": "G013",
       "status": "Disahkan",
