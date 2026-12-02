@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-02T01:29:34.105Z",
+  "updatedAt": "2026-12-02T01:30:22.010Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -588,7 +588,7 @@
       "category": "Hal Ehwal Murid",
       "weight": 5,
       "qualification": "SEMUA",
-      "teacherId": "G009",
+      "teacherId": "G014",
       "status": "Disahkan",
       "description": "Menyelaras aktiviti amalan Guru Penyayang seperti menyambut kehadiran murid di pintu pagar, sambutan hari lahir dan program mentor-mentee."
     },
