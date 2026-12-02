@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-02T01:29:21.489Z",
+  "updatedAt": "2026-12-02T01:29:34.105Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -411,16 +411,6 @@
       "teacherId": "G007",
       "status": "Disahkan",
       "description": "Menyelaras Pentaksiran Bilik Darjah (PBD) dan Ujian Akhir Sesi Akademik (UASA), mengurus jadual peperiksaan serta pengisian pelaporan dalam sistem IDME."
-    },
-    {
-      "id": "T020",
-      "name": "Setiausaha Pentaksiran Psikometrik",
-      "category": "Peperiksaan dan Pentaksiran",
-      "weight": 6,
-      "qualification": "SEMUA",
-      "teacherId": "G014",
-      "status": "Disahkan",
-      "description": "Menyelaras pelaksanaan Inventori Kecerdasan Pelbagai (IKeP) bagi murid Tahun 6 serta menganalisis profil kecenderungan murid."
     },
     {
       "id": "T021",
