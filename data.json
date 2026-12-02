@@ -1,6 +1,6 @@
 {
   "school": "SK SERI CHANTEK (JBA0010)",
-  "updatedAt": "2026-12-02T01:31:25.730Z",
+  "updatedAt": "2026-12-02T01:31:37.884Z",
   "idealRange": {
     "min": 20,
     "max": 30
@@ -1007,7 +1007,7 @@
       "name": "Penyelaras PLAN",
       "description": "Melaksanakan tugas dan tanggungjawab sebagai Penyelaras PLAN di bawah bidang Kurikulum.",
       "category": "Kurikulum",
-      "weight": 3,
+      "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G013",
       "status": "Disahkan"
