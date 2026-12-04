@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:53:17.056Z",
+  "updatedAt": "2026-12-04T07:54:09.956Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -1067,7 +1067,7 @@
       "category": "Hal Ehwal Murid",
       "weight": 2,
       "qualification": "SEMUA",
-      "teacherId": "G019",
+      "teacherId": "G009",
       "status": "Disahkan"
     },
     {
