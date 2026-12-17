@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:12:30.354Z",
+  "updatedAt": "2026-12-17T05:12:47.582Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -983,7 +983,7 @@
       "name": "Bendahari PIBG",
       "description": "Pengurusan kewangan PIBG sekolah",
       "category": "Pentadbiran",
-      "weight": 6,
+      "weight": 7,
       "qualification": "SEMUA",
       "teacherId": "G018",
       "status": "Disahkan"
