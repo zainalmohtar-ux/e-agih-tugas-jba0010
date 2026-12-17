@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:07:20.075Z",
+  "updatedAt": "2026-12-17T05:08:28.045Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -814,7 +814,7 @@
       "category": "Pengurusan Kelas",
       "weight": 3,
       "qualification": "SEMUA",
-      "teacherId": "G004",
+      "teacherId": "G020",
       "status": "Disahkan",
       "description": "Membantu Guru Kelas 3 Cerdik mengurus kehadiran murid, keceriaan sudut bacaan kelas serta memangku tugas pengurusan kelas semasa ketiadaan guru kelas."
     },
