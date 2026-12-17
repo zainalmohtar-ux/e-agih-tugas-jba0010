@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:11:55.153Z",
+  "updatedAt": "2026-12-17T05:12:30.354Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -1043,7 +1043,7 @@
       "name": "Penyelaras Bantuan MAIJ",
       "description": "Mengurus permohonan, mengenal pasti murid yang layak menerima bantuan MAIJ, menyelaras dokumentasi dan memastikan bantuan disampaikan kepada penerima yang berkelayakan.",
       "category": "Hal Ehwal Murid",
-      "weight": 2,
+      "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G018",
       "status": "Disahkan"
