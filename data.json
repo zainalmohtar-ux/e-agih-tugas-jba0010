@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:21:02.466Z",
+  "updatedAt": "2026-12-17T05:26:36.755Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -282,9 +282,9 @@
       "id": "T007",
       "name": "Setiausaha JPMS",
       "category": "Data dan Maklumat",
-      "weight": 6,
+      "weight": 3,
       "qualification": "SEMUA",
-      "teacherId": "G013",
+      "teacherId": "G019",
       "status": "Disahkan",
       "description": "Menyelaras Jawatankuasa Pengurusan Maklumat Sekolah (JPMS), memastikan kesahihan data operasi sekolah serta mengesahkan pelaporan data peringkat sekolah."
     },
