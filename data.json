@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:11:39.881Z",
+  "updatedAt": "2026-12-17T05:11:55.153Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -1033,7 +1033,7 @@
       "name": "Penyelaras RTO (j-QAF)",
       "description": "Menyelaras pelaksanaan program RTO j-QAF, merancang aktiviti pemulihan dan pengukuhan, memantau pencapaian murid",
       "category": "Kurikulum",
-      "weight": 2,
+      "weight": 4,
       "qualification": "SEMUA",
       "teacherId": "G018",
       "status": "Disahkan"
