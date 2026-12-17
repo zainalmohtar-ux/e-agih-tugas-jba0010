@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:02:06.358Z",
+  "updatedAt": "2026-12-17T05:03:43.477Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -207,6 +207,14 @@
       "option": "PENDIDIKAN ISLAM",
       "status": "Aktif",
       "maxLoad": 30
+    },
+    {
+      "id": "G020",
+      "name": "NOOR BAIZURA BINTI ZAINAL",
+      "position": "GURU PENOLONG",
+      "option": "COS",
+      "maxLoad": 30,
+      "status": "Aktif"
     }
   ],
   "tasks": [
