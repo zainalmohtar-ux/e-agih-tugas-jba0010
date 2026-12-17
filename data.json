@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:09:30.973Z",
+  "updatedAt": "2026-12-17T05:10:13.077Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -254,7 +254,7 @@
       "category": "Kewangan",
       "weight": 4,
       "qualification": "SEMUA",
-      "teacherId": "G018",
+      "teacherId": "G020",
       "status": "Disahkan",
       "description": "Menjalankan semakan dan pengauditan dalaman ke atas penyata kewangan sekolah, buku tunai, resit rasmi dan tatacara perolehan mengikut pekeliling kewangan."
     },
