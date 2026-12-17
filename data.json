@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:27:19.430Z",
+  "updatedAt": "2026-12-17T05:27:28.696Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -282,7 +282,7 @@
       "id": "T007",
       "name": "Setiausaha JPMS",
       "category": "Data dan Maklumat",
-      "weight": 3,
+      "weight": 2,
       "qualification": "SEMUA",
       "teacherId": "G019",
       "status": "Disahkan",
