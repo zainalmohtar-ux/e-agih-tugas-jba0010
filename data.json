@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:08:28.045Z",
+  "updatedAt": "2026-12-17T05:09:30.973Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -574,7 +574,7 @@
       "category": "Hal Ehwal Murid",
       "weight": 5,
       "qualification": "SEMUA",
-      "teacherId": "G016",
+      "teacherId": "G020",
       "status": "Disahkan",
       "description": "Merancang dan melaksanakan program Pendidikan Pencegahan Dadah (PPDa), sudut info anti-rokok/vape serta minggu kesedaran PPDa."
     },
