@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:10:13.077Z",
+  "updatedAt": "2026-12-17T05:10:41.113Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -464,7 +464,7 @@
       "category": "Kurikulum",
       "weight": 8,
       "qualification": "SENI VISUAL",
-      "teacherId": "G018",
+      "teacherId": "G020",
       "status": "Disahkan",
       "description": "Menyelaras aktiviti Pendidikan Seni Visual, mengurus keperluan bahan seni murid serta pameran hasil karya kreatif peringkat sekolah."
     },
