@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:27:28.696Z",
+  "updatedAt": "2026-12-17T05:28:32.212Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -1053,7 +1053,7 @@
       "name": "Penyelaras BAP",
       "description": "Menyelaras pengurusan Bantuan Awal Persekolahan (BAP), mengemas kini data penerima, mengurus dokumentasi pembayaran dan memastikan agihan bantuan dilaksanakan mengikut ketetapan KPM.",
       "category": "Hal Ehwal Murid",
-      "weight": 2,
+      "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G007",
       "status": "Disahkan"
