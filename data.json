@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:11:24.039Z",
+  "updatedAt": "2026-12-17T05:11:39.881Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -1173,7 +1173,7 @@
       "name": "Penyelaras Memanah",
       "description": "Merancang dan menyelaras latihan memanah, memastikan pematuhan aspek keselamatan, mengenal pasti bakat murid serta mengurus penyertaan atlet dalam pertandingan memanah.",
       "category": "Kokurikulum",
-      "weight": 2,
+      "weight": 3,
       "qualification": "SEMUA",
       "teacherId": "G018",
       "status": "Disahkan"
