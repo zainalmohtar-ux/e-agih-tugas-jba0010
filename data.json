@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:03:43.477Z",
+  "updatedAt": "2026-12-17T05:07:20.075Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -344,7 +344,7 @@
       "category": "Kurikulum",
       "weight": 4,
       "qualification": "SEMUA",
-      "teacherId": "G002",
+      "teacherId": "G020",
       "status": "Disahkan",
       "description": "Menyediakan analisis data pencapaian murid dan menyelaras sesi Dialog Prestasi Kurikulum bersama pentadbir serta ketua panitia."
     },
