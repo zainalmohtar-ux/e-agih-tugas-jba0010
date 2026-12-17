@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:12:47.582Z",
+  "updatedAt": "2026-12-17T05:19:29.047Z",
   "school": "SK Seri Chantek (JBA0010)",
   "idealRange": {
     "min": 20,
@@ -924,7 +924,7 @@
       "category": "Pentadbiran",
       "weight": 6,
       "qualification": "SEMUA",
-      "teacherId": "G007",
+      "teacherId": "G013",
       "status": "Disahkan",
       "description": "Menyelaras program galakan membaca Nadi Ilmu Amalan Membaca (NILAM), merekod bacaan murid dalam sistem IQ-NILAM dan anugerah tokoh pembaca."
     },
